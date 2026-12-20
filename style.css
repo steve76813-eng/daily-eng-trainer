@@ -1,0 +1,16 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans TC",sans-serif;background:#fdf6e3;color:#333;line-height:1.7}
+header{background:#cdeac0;text-align:center;padding:28px 16px}header h1{margin:0;font-size:2rem}header p{margin:4px 0 0;color:#555}
+main{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+.card{display:block;background:#fff;border:1px solid #e8ddc0;border-radius:12px;padding:16px 20px;margin:12px 0;text-decoration:none;color:inherit}
+.card:hover{box-shadow:0 2px 10px rgba(0,0,0,.08)}.date{color:#888;font-size:.9rem}.card h2{margin:4px 0;font-size:1.25rem}.zh{color:#666}
+.pager{display:flex;gap:12px;justify-content:center;margin:24px 0}.pager a,.btn{background:#fff;border:1px solid #d8cfae;border-radius:8px;padding:6px 14px;text-decoration:none;color:#333;cursor:pointer;font-size:1rem}
+.toolbar{position:sticky;top:0;background:#fdf6e3;padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;z-index:5}
+.para{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0}.para .zh{border-top:1px dashed #ddd;padding-top:8px}
+.nozh{color:#b08d57;font-size:.92rem}body.hide-zh .zh,body.hide-zh .nozh{display:none}
+.sent{margin:6px 0}.sent button{border:none;background:none;cursor:pointer;font-size:1rem}
+.vocab{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0}.vocab h3{margin:0 0 6px;color:#0e4173}
+.ex{margin:4px 0 4px 16px}.ex .zh{color:#666}
+.quiz{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0}.quiz label{display:block;margin:6px 0;cursor:pointer}
+.result{font-weight:700}.ok{color:#2e7d32}.bad{color:#c62828}
+audio{width:100%;margin:12px 0}footer{text-align:center;color:#888;padding:20px}
+.nav{display:flex;justify-content:space-between;margin:24px 0}
