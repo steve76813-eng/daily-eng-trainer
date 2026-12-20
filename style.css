@@ -1,16 +1,255 @@
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans TC",sans-serif;background:#fdf6e3;color:#333;line-height:1.7}
-header{background:#cdeac0;text-align:center;padding:28px 16px}header h1{margin:0;font-size:2rem}header p{margin:4px 0 0;color:#555}
-main{max-width:760px;margin:0 auto;padding:20px 16px 40px}
-.card{display:block;background:#fff;border:1px solid #e8ddc0;border-radius:12px;padding:16px 20px;margin:12px 0;text-decoration:none;color:inherit}
-.card:hover{box-shadow:0 2px 10px rgba(0,0,0,.08)}.date{color:#888;font-size:.9rem}.card h2{margin:4px 0;font-size:1.25rem}.zh{color:#666}
-.pager{display:flex;gap:12px;justify-content:center;margin:24px 0}.pager a,.btn{background:#fff;border:1px solid #d8cfae;border-radius:8px;padding:6px 14px;text-decoration:none;color:#333;cursor:pointer;font-size:1rem}
-.toolbar{position:sticky;top:0;background:#fdf6e3;padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;z-index:5}
-.para{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0}.para .zh{border-top:1px dashed #ddd;padding-top:8px}
-.nozh{color:#b08d57;font-size:.92rem}body.hide-zh .zh,body.hide-zh .nozh{display:none}
-.sent{margin:6px 0}.sent button{border:none;background:none;cursor:pointer;font-size:1rem}
-.vocab{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0}.vocab h3{margin:0 0 6px;color:#0e4173}
-.ex{margin:4px 0 4px 16px}.ex .zh{color:#666}
-.quiz{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0}.quiz label{display:block;margin:6px 0;cursor:pointer}
-.result{font-weight:700}.ok{color:#2e7d32}.bad{color:#c62828}
-audio{width:100%;margin:12px 0}footer{text-align:center;color:#888;padding:20px}
-.nav{display:flex;justify-content:space-between;margin:24px 0}
+/* Daily Eng Trainer — layout matched to the original InfinityFree site */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  background:#F7F3DF;
+  color:#2b2b26;
+  line-height:1.6;
+}
+a{color:#2F6B2F}
+button{font-family:inherit}
+.wrap{max-width:900px;margin:0 auto;padding:18px 16px 48px}
+
+/* ---------- Homepage banner ---------- */
+.banner{
+  background:#DFEDCC;
+  text-align:center;
+  padding:34px 16px 30px;
+}
+.banner h1{
+  margin:0;
+  color:#2F6B2F;
+  font-size:27px;
+  font-weight:700;
+  line-height:1.3;
+}
+.banner p{
+  margin:8px 0 0;
+  color:#5c6b52;
+  font-size:15.5px;
+}
+
+/* ---------- Article list cards ---------- */
+.card{
+  display:block;
+  background:#FFFEF2;
+  border:1px solid #E4DDBE;
+  border-radius:12px;
+  box-shadow:0 1px 3px rgba(90,80,40,.06);
+  padding:16px 18px;
+  margin:0 0 15px;
+  text-decoration:none;
+  color:inherit;
+}
+.card:hover{box-shadow:0 2px 8px rgba(90,80,40,.12)}
+.card .date{color:#8a7f63;font-size:13px;margin-bottom:3px}
+.card h2{
+  margin:0;
+  color:#2F6B2F;
+  font-size:21px;
+  font-weight:700;
+  line-height:1.25;
+}
+.card .zh{color:#9A6B2F;font-size:16.5px;margin-top:3px}
+
+/* ---------- Pagination / nav buttons ---------- */
+.pager{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  margin:22px 0 6px;font-size:15px;color:#5c6b52;
+}
+.pager a,.pager .disabled,.nav a,.nav .disabled{
+  display:inline-block;
+  background:#E3F0D2;
+  color:#2F6B2F;
+  border:1px solid #C9DFB0;
+  border-radius:999px;
+  padding:6px 16px;
+  text-decoration:none;
+  font-size:15px;
+}
+.pager .disabled,.nav .disabled{background:#EFF0E2;color:#a9ad97;border-color:#E0E1CE}
+.nav{display:flex;justify-content:space-between;gap:12px;margin:30px 0 4px}
+
+/* ---------- Article toolbar (sticky) ---------- */
+.toolbar{
+  position:sticky;top:0;z-index:20;
+  background:#E6F2D8;
+  border-bottom:1px solid #D3E4BC;
+  padding:8px 12px 10px;
+}
+.toolbar-inner{max-width:900px;margin:0 auto}
+.toolbar .brand{font-size:13px;color:#5c6b52;margin-bottom:6px}
+.toolbar .brand b{color:#2F6B2F;font-size:14px}
+.toolbar-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.toolbar-row + .toolbar-row{margin-top:8px}
+.tbtn{
+  display:inline-flex;align-items:center;gap:4px;
+  border-radius:999px;
+  padding:6px 14px;
+  font-size:15px;
+  text-decoration:none;
+  cursor:pointer;
+  border:1px solid #9DBE7E;
+  background:#FFFEF2;
+  color:#2F6B2F;
+}
+.tbtn.primary{background:#4C9440;border-color:#4C9440;color:#fff;font-weight:700}
+.tbtn:disabled{opacity:.45;cursor:not-allowed}
+.hide-zh-label{display:inline-flex;align-items:center;gap:5px;font-size:15px;color:#2F6B2F;cursor:pointer}
+.hide-zh-label input{width:17px;height:17px;accent-color:#4C9440}
+.ctl{display:inline-flex;align-items:center;gap:6px;font-size:14.5px;color:#44543a}
+.ctl input[type=range]{width:110px;accent-color:#4C9440}
+.ctl select{
+  font-family:inherit;font-size:14px;max-width:170px;
+  padding:4px 6px;border:1px solid #B9D29B;border-radius:8px;background:#FFFEF2;color:#2b2b26;
+}
+.ctl select:disabled{opacity:.5}
+.rate-val{min-width:2em;font-variant-numeric:tabular-nums}
+
+/* ---------- Article title ---------- */
+.art-title{
+  margin:14px 0 2px;
+  color:#2F6B2F;
+  font-size:29px;
+  font-weight:700;
+  line-height:1.3;
+}
+.art-title .say-title{
+  border:none;background:none;cursor:pointer;
+  font-size:22px;vertical-align:baseline;padding:0 2px;
+}
+.art-title .say-title:disabled{opacity:.4;cursor:not-allowed}
+.art-zh{color:#9A6B2F;font-size:18px;margin:2px 0 10px}
+.audio-box{margin:12px 0 6px}
+.audio-box .audio-label{color:#5c6b52;font-size:14px;margin-bottom:4px}
+.audio-box audio{width:100%}
+
+/* ---------- Sentence rows ---------- */
+.sent{
+  display:flex;align-items:flex-start;gap:8px;
+  padding:12px 2px;
+  border-bottom:1px solid #EAE3C8;
+}
+.sent .say{
+  flex:0 0 34px;
+  border:none;background:none;cursor:pointer;
+  font-size:19px;line-height:1.5;padding:0;
+  color:#4C9440;
+}
+.sent .say:disabled{opacity:.35;cursor:not-allowed}
+.sent .body{flex:1 1 auto;min-width:0}
+.sent .en{font-size:19.5px;line-height:1.5;color:#24241f}
+.sent .en .vocab-mark{
+  color:#1D5FBF;
+  text-decoration:underline dotted #1D5FBF 1.5px;
+  text-underline-offset:3px;
+}
+.sent .zh{font-size:16px;line-height:1.55;color:#7d7260;margin-top:2px}
+.sent .hide-one{
+  flex:0 0 auto;
+  display:flex;align-items:center;gap:3px;
+  font-size:13px;color:#8a7f63;cursor:pointer;padding-top:5px;
+  white-space:nowrap;
+}
+.sent .hide-one input{width:15px;height:15px;accent-color:#4C9440}
+.sent.zh-hidden .zh{display:none}
+body.hide-zh .sent .zh,body.hide-zh .para-zh{display:none}
+.para-zh{
+  font-size:16px;line-height:1.6;color:#7d7260;
+  margin:0;padding:10px 2px 12px 42px;
+  border-bottom:1px solid #EAE3C8;
+}
+.nozh{color:#b08d57;font-size:14.5px}
+.section-h{
+  color:#2F6B2F;font-size:20px;font-weight:700;
+  margin:30px 0 4px;
+}
+.vocab-intro,.vocab-review{color:#7d7260;font-size:16px;margin:8px 0}
+
+/* ---------- Quiz (kept feature, original-style colors) ---------- */
+.quiz{
+  background:#FFFEF2;border:1px solid #E4DDBE;border-radius:12px;
+  padding:14px 18px;margin:12px 0;
+}
+.quiz p{margin:0 0 8px;font-size:17px}
+.quiz label{display:block;margin:6px 0;cursor:pointer;font-size:16.5px}
+.quiz input{accent-color:#4C9440;width:16px;height:16px}
+.result{font-weight:700;margin-top:8px}
+.result.ok{color:#2e7d32}
+.result.bad{color:#c62828}
+.check-btn{
+  background:#4C9440;border:1px solid #4C9440;color:#fff;font-weight:700;
+  border-radius:999px;padding:8px 20px;font-size:16px;cursor:pointer;margin-top:6px;
+}
+.source-line{color:#8a7f63;font-size:14px;margin-top:26px}
+
+/* ---------- Vocabulary tab + drawer ---------- */
+.vocab-tab{
+  position:fixed;right:0;top:42%;z-index:30;
+  background:#4C9440;color:#fff;border:none;cursor:pointer;
+  writing-mode:vertical-rl;
+  padding:16px 9px;
+  border-radius:10px 0 0 10px;
+  font-size:16px;font-weight:700;letter-spacing:3px;
+  box-shadow:-2px 2px 8px rgba(60,80,40,.25);
+}
+.drawer-backdrop{
+  position:fixed;inset:0;z-index:40;
+  background:rgba(50,50,35,.45);
+  opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.drawer-backdrop.open{opacity:1;pointer-events:auto}
+.drawer{
+  position:fixed;top:0;right:0;z-index:41;
+  width:88%;max-width:420px;height:100dvh;
+  background:#FDFBF0;
+  box-shadow:-4px 0 18px rgba(60,60,30,.25);
+  transform:translateX(105%);
+  transition:transform .28s ease;
+  display:flex;flex-direction:column;
+}
+.drawer.open{transform:translateX(0)}
+.drawer-head{
+  background:#E6F2D8;color:#2F6B2F;font-weight:700;font-size:19px;
+  padding:14px 18px;display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid #D3E4BC;
+}
+.drawer-close{border:none;background:none;font-size:20px;color:#2F6B2F;cursor:pointer;padding:2px 6px}
+.drawer-body{overflow-y:auto;padding:6px 18px 28px}
+.vocab{padding:14px 0;border-bottom:1px solid #EAE3C8}
+.vocab h3{margin:0 0 4px;font-size:20px;color:#24241f;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.vocab .phonetic{font-size:15px;color:#8a7f63;font-weight:400}
+.vocab .level{
+  font-size:12.5px;font-weight:700;color:#2F6B2F;background:#E3F0D2;
+  border:1px solid #C9DFB0;border-radius:999px;padding:1px 9px;
+}
+.vocab .say-word{border:none;background:none;cursor:pointer;font-size:17px;color:#4C9440;padding:0}
+.vocab .say-word:disabled{opacity:.35;cursor:not-allowed}
+.vocab .meaning{color:#9A6B2F;font-size:16.5px;margin:2px 0 6px}
+.vocab .ex{margin:6px 0 6px 14px;font-size:16px;line-height:1.55}
+.vocab .ex .zh{color:#7d7260;font-size:15px}
+
+/* ---------- Desktop ---------- */
+@media (min-width:760px){
+  .wrap{padding:24px 24px 56px}
+  .banner{padding:44px 16px 38px}
+  .banner h1{font-size:32px}
+  .banner p{font-size:16.5px}
+  .card{padding:18px 22px}
+  .card h2{font-size:22px}
+  .art-title{font-size:32px}
+  .toolbar{padding:10px 16px 12px}
+  .toolbar .brand{margin-bottom:0;margin-right:6px}
+  .toolbar-inner{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px}
+  .toolbar-row + .toolbar-row{margin-top:0}
+  .drawer{width:420px}
+}
+/* Keep the vocab tab clear of very narrow screens' text */
+@media (max-width:420px){
+  .wrap{padding:16px 14px 44px}
+  .sent .en{font-size:18.5px}
+  .ctl select{max-width:128px}
+  .ctl input[type=range]{width:88px}
+}
