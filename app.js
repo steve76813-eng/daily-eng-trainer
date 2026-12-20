@@ -167,8 +167,6 @@ function articleHtml(a, prev, next) {
     <h2 class="art-title">${esc(a.titleEn)}
       <button class="say-title" data-say="${esc(a.titleEn)}" title="朗讀標題" aria-label="朗讀標題">🔊</button></h2>
     <p class="art-zh">${esc(a.titleZh || "")}</p>
-    ${a.audioUrl ? `<div class="audio-box"><div class="audio-label">ICRT 原音</div>
-      <audio controls preload="none" src="${esc(a.audioUrl)}"></audio></div>` : ""}
     ${story}
     ${dialogue}
     ${a.vocabIntro ? `<p class="vocab-intro">${esc(a.vocabIntro)}</p>` : ""}

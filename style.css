@@ -122,9 +122,6 @@ button{font-family:inherit}
 }
 .art-title .say-title:disabled{opacity:.4;cursor:not-allowed}
 .art-zh{color:#9A6B2F;font-size:18px;margin:2px 0 10px}
-.audio-box{margin:12px 0 6px}
-.audio-box .audio-label{color:#5c6b52;font-size:14px;margin-bottom:4px}
-.audio-box audio{width:100%}
 
 /* ---------- Sentence rows ---------- */
 .sent{

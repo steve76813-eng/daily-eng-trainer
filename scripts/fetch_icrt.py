@@ -23,15 +23,13 @@ def is_complete(a):
         and len([v for v in (a.get("vocab") or []) if v.get("source") != "cefr"]) >= 4
         and all(v.get("examples") for v in a["vocab"] if v.get("source") != "cefr")
         and len(a.get("quiz") or []) >= 3
-        and all(q.get("answerKey") and len(q.get("options") or []) >= 3 for q in a["quiz"])
-        and a.get("audioUrl") and "NK.mp3" in a["audioUrl"])
+        and all(q.get("answerKey") and len(q.get("options") or []) >= 3 for q in a["quiz"]))
 
 def parse_page(page, d):
-    m = re.search(r"https://www\.icrt\.com\.tw/+en/ext/rss/LunchBox/(\d{8}NK\.mp3)", page)
-    if not m:
-        return None
-    audio = "https://www.icrt.com.tw/en/ext/rss/LunchBox/" + m.group(1)
-    i = page.find(m.group(1)); j = page.find('class="txts"', i)
+    # The News for Kids transcript is the first txts block on the page
+    # (News Bites follows it). Original audio is intentionally not
+    # fetched or recorded.
+    j = page.find('class="txts"')
     if j < 0:
         return None
     k = page.find('class="txts"', j + 10)
@@ -125,7 +123,7 @@ def parse_page(page, d):
             quiz[-1]["question"] += " " + b
     for n, q in enumerate(quiz, 1):
         q["answerKey"] = answers.get(n)
-    art = {"date": d, "titleEn": clean(title), "titleZh": None, "audioUrl": audio,
+    art = {"date": d, "titleEn": clean(title), "titleZh": None,
            "lunchboxUrl": URL.format(d=d), "sourceUrl": URL.format(d=d),
            "paragraphs": paragraphs, "sentences": sentences,
            "vocabIntro": intro, "vocab": vocab, "vocabReview": review, "quiz": quiz}
@@ -133,6 +131,7 @@ def parse_page(page, d):
 
 def merge_preserved(old, art):
     """Preserve Muse translations and CEFR vocab when re-fetching an article."""
+    art.pop("audioUrl", None)
     if not old:
         for v in art.get("vocab", []):
             v.setdefault("source", "icrt")
@@ -204,6 +203,8 @@ def main():
     ap.add_argument("--today", help="override today YYYY-MM-DD (Asia/Taipei date)")
     args = ap.parse_args()
     articles = {a["date"]: a for a in load()}
+    for a in articles.values():
+        a.pop("audioUrl", None)
     if args.dates:
         targets = [d.strip() for d in args.dates.split(",") if d.strip()]
     else:
