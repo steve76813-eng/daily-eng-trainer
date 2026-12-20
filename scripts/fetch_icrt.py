@@ -20,8 +20,8 @@ def split_sentences(text):
 def is_complete(a):
     return bool(a and a.get("titleEn") and len(a.get("paragraphs") or []) >= 3
         and len(a.get("sentences") or []) >= 10
-        and len(a.get("vocab") or []) >= 4
-        and all(v.get("examples") for v in a["vocab"])
+        and len([v for v in (a.get("vocab") or []) if v.get("source") != "cefr"]) >= 4
+        and all(v.get("examples") for v in a["vocab"] if v.get("source") != "cefr")
         and len(a.get("quiz") or []) >= 3
         and all(q.get("answerKey") and len(q.get("options") or []) >= 3 for q in a["quiz"])
         and a.get("audioUrl") and "NK.mp3" in a["audioUrl"])
@@ -131,6 +131,55 @@ def parse_page(page, d):
            "vocabIntro": intro, "vocab": vocab, "vocabReview": review, "quiz": quiz}
     return art if is_complete(art) else None
 
+def merge_preserved(old, art):
+    """Preserve Muse translations and CEFR vocab when re-fetching an article."""
+    if not old:
+        for v in art.get("vocab", []):
+            v.setdefault("source", "icrt")
+        return art
+    if old.get("titleZh") and not art.get("titleZh"):
+        art["titleZh"] = old["titleZh"]
+    # Sentence translations, matched by English text (queue for duplicates).
+    zh_by_en = {}
+    for s in old.get("sentences", []):
+        if s.get("zh"):
+            zh_by_en.setdefault(s["en"], []).append(s["zh"])
+    for s in art.get("sentences", []):
+        if not s.get("zh") and zh_by_en.get(s["en"]):
+            s["zh"] = zh_by_en[s["en"]].pop(0)
+    # Paragraph Chinese: keep old, else compose from sentence translations.
+    old_para_zh = {p["en"]: p.get("zh") for p in old.get("paragraphs", []) if p.get("zh")}
+    for pi, p in enumerate(art.get("paragraphs", [])):
+        if not p.get("zh"):
+            p["zh"] = old_para_zh.get(p["en"])
+        if not p.get("zh"):
+            parts = [s["zh"] for s in art.get("sentences", [])
+                     if s.get("para") == pi and s.get("zh")]
+            if parts:
+                p["zh"] = "".join(parts)
+    # Vocab: enrich ICRT terms from old data, preserve CEFR additions.
+    old_vocab = {v["term"].lower(): v for v in old.get("vocab", [])}
+    ex_zh = {}
+    for v in old.get("vocab", []):
+        for e in v.get("examples", []):
+            if e.get("zh"):
+                ex_zh.setdefault(e["en"], []).append(e["zh"])
+    for v in art.get("vocab", []):
+        v["source"] = "icrt"
+        ov = old_vocab.get(v["term"].lower())
+        if ov:
+            for k in ("level", "phonetic", "pos"):
+                if ov.get(k) and not v.get(k):
+                    v[k] = ov[k]
+        for e in v.get("examples", []):
+            if not e.get("zh") and ex_zh.get(e["en"]):
+                e["zh"] = ex_zh[e["en"]].pop(0)
+    have = {v["term"].lower() for v in art.get("vocab", [])}
+    for v in old.get("vocab", []):
+        if v.get("source") == "cefr" and v["term"].lower() not in have:
+            art["vocab"].append(v)
+    return art
+
 def fetch(d):
     req = urllib.request.Request(URL.format(d=d), headers={"User-Agent": "Mozilla/5.0 DailyEngTrainer"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -170,8 +219,7 @@ def main():
         if not art:
             print(f"{ds}: no complete article (skipped)"); continue
         old = articles.get(ds)
-        if old and old.get("titleZh") and not art.get("titleZh"):
-            art["titleZh"] = old["titleZh"]
+        art = merge_preserved(old, art)
         if old != art:
             articles[ds] = art; changed.append(ds)
             print(f"{ds}: updated {art['titleEn']}")

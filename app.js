@@ -21,7 +21,10 @@ function markVocab(en, terms) {
   const clean = [...new Set((terms || []).map(t => String(t || "").trim()).filter(Boolean))]
     .sort((a, b) => b.length - a.length);
   if (!clean.length) return esc(en);
-  const pattern = clean.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+  const pattern = clean.map(t => {
+    const base = t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return /^[A-Za-z][A-Za-z'-]*$/.test(t) ? base + "(?:s|es|ed|d|ing)?" : base;
+  }).join("|");
   const re = new RegExp("\\b(" + pattern + ")\\b", "gi");
   let out = "", last = 0, m;
   const text = String(en ?? "");
@@ -38,7 +41,7 @@ function markVocab(en, terms) {
 /* Dialogue lines come from each vocabulary term's example exchange (A/B). */
 function dialogueLines(a) {
   const lines = [];
-  (a.vocab || []).forEach(v => {
+  (a.vocab || []).filter(v => v.source !== "cefr").forEach(v => {
     (v.examples || []).forEach((e, i) => {
       lines.push({ en: e.en, zh: e.zh || "", speaker: i % 2 === 0 ? "A" : "B" });
     });
@@ -71,37 +74,20 @@ function sentenceRow(en, zh, terms, voiceTag) {
       <div class="en">${markVocab(en, terms)}</div>
       ${zh ? `<div class="zh">${esc(zh)}</div>` : ""}
     </div>
-    <label class="hide-one" title="隱藏英文，聽朗讀練習"><input type="checkbox" class="hide-en">隱藏</label>
+    <label class="hide-one" title="隱藏這一句的中文"><input type="checkbox" class="hide-zh-one">隱藏</label>
   </div>`;
 }
 
 function articleHtml(a, prev, next) {
   const terms = (a.vocab || []).map(v => v.term);
-  /* Story: sentence rows grouped by paragraph. The fetched data carries
-     Chinese at paragraph level (repeated on each sentence), so the
-     paragraph translation is shown once, under its sentences. */
+  /* Story: sentence rows with sentence-level Chinese under each sentence. */
   let story = "";
   const paras = a.paragraphs || [];
   const sents = a.sentences || [];
   if (sents.length) {
-    let curPara = null;
-    const flushParaZh = p => {
-      if (p === null || p === undefined) return;
-      const para = paras[p];
-      if (para && para.zh) story += `<p class="para-zh">${esc(para.zh)}</p>`;
-      else if (para) story += `<p class="para-zh nozh">（本段 ICRT 逐字稿沒有中文翻譯）</p>`;
-    };
-    sents.forEach(s => {
-      if (curPara !== null && s.para !== curPara) flushParaZh(curPara);
-      curPara = s.para;
-      story += sentenceRow(s.en, "", terms, "");
-    });
-    flushParaZh(curPara);
+    story = sents.map(s => sentenceRow(s.en, s.zh || "", terms, "")).join("");
   } else {
-    story = paras.map(p =>
-      sentenceRow(p.en, "", terms, "") +
-      (p.zh ? `<p class="para-zh">${esc(p.zh)}</p>`
-            : `<p class="para-zh nozh">（本段 ICRT 逐字稿沒有中文翻譯）</p>`)).join("");
+    story = paras.map(p => sentenceRow(p.en, p.zh || "", terms, "")).join("");
   }
 
   const dlg = dialogueLines(a);
@@ -165,6 +151,7 @@ function drawerHtml(a) {
         ${v.phonetic ? `<span class="phonetic">${esc(v.phonetic)}</span>` : ""}
         <button class="say-word" data-say="${esc(v.term)}" title="朗讀單字" aria-label="朗讀單字">🔊</button>
         ${v.level ? `<span class="level">${esc(v.level)}</span>` : ""}
+        ${v.source === "icrt" ? `<span class="level icrt">ICRT</span>` : ""}
       </h3>
       ${v.zh ? `<p class="meaning">${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)}</p>` : ""}
       ${(v.examples || []).map(e =>
@@ -219,10 +206,9 @@ if (typeof document !== "undefined") {
     $("#hideZh").addEventListener("change", e => {
       document.body.classList.toggle("hide-zh", e.target.checked);
     });
-    document.querySelectorAll(".hide-en").forEach(cb => {
+    document.querySelectorAll(".hide-zh-one").forEach(cb => {
       cb.addEventListener("change", () => {
-        const en = cb.closest(".sent").querySelector(".en");
-        if (en) en.style.visibility = cb.checked ? "hidden" : "";
+        cb.closest(".sent").classList.toggle("zh-hidden", cb.checked);
       });
     });
 
@@ -277,29 +263,45 @@ if (typeof document !== "undefined") {
 
     const rate = () => parseFloat(rateEl.value) || 0.9;
     const voiceFor = tag => voices[tag === "B" ? voiceBSel.value : voiceSel.value];
-    const speak = (text, tag) => {
+    const clearReading = () => document.querySelectorAll(".reading")
+      .forEach(el => el.classList.remove("reading"));
+    const markReading = row => {
+      clearReading();
+      if (!row) return;
+      row.classList.add("reading");
+      try { row.scrollIntoView({ behavior: "smooth", block: "center" }); } catch (e) { /* ignore */ }
+    };
+    const speak = (text, tag, row) => {
       try {
         const u = new window.SpeechSynthesisUtterance(text);
         u.lang = "en-US";
         u.rate = rate();
         const v = voiceFor(tag);
         if (v) u.voice = v;
+        u.onstart = () => markReading(row);
+        u.onend = () => { if (row) row.classList.remove("reading"); };
+        u.onerror = () => { if (row) row.classList.remove("reading"); };
         synth.speak(u);
       } catch (e) { /* TTS failure must not break the page */ }
     };
 
     sayButtons.forEach(b => b.addEventListener("click", () => {
       try { synth.cancel(); } catch (e) { /* ignore */ }
-      speak(b.dataset.say, b.dataset.voice);
+      const row = b.closest(".sent") || b.closest(".art-title");
+      markReading(row);
+      speak(b.dataset.say, b.dataset.voice, row);
     }));
     $("#playAll").addEventListener("click", () => {
       try { synth.cancel(); } catch (e) { /* ignore */ }
-      speak(a.titleEn, "A");
-      (a.sentences || []).forEach(s => speak(s.en, "A"));
-      dialogueLines(a).forEach(l => speak(l.en, l.speaker));
+      const rows = document.querySelectorAll(".sent");
+      speak(a.titleEn, "A", document.querySelector(".art-title"));
+      (a.sentences || []).forEach((s, i) => speak(s.en, "A", rows[i]));
+      dialogueLines(a).forEach((l, i) =>
+        speak(l.en, l.speaker, rows[(a.sentences || []).length + i]));
     });
     $("#stop").addEventListener("click", () => {
       try { synth.cancel(); } catch (e) { /* ignore */ }
+      clearReading();
     });
   }
 }
