@@ -197,16 +197,16 @@ function toolbarHtml(a) {
   </div>`;
 }
 
-function drawerHtml(a) {
-  const items = (a.vocab || []).map((v, i) => {
-    /* zh is the sense used in this article; zh2 is a second common sense.
-       Example sentences are intentionally not shown in the drawer. */
-    const meanings = v.zh2
-      ? `<p class="meaning"><span class="meaning-num">1</span>${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)} <span class="in-article">本文意思</span></p>
-         <p class="meaning meaning-2"><span class="meaning-num">2</span>${esc(v.zh2)}</p>`
-      : (v.zh ? `<p class="meaning">${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)}</p>` : "");
-    return `
-    <div class="vocab" id="vocab-${i}" data-term="${esc(String(v.term).toLowerCase())}">
+/* One vocabulary entry. zh is the sense used in this article; zh2 is a
+   second common sense. Example sentences are intentionally not shown. */
+function vocabEntryHtml(v) {
+  if (!v) return "";
+  const meanings = v.zh2
+    ? `<p class="meaning"><span class="meaning-num">1</span>${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)} <span class="in-article">本文意思</span></p>
+       <p class="meaning meaning-2"><span class="meaning-num">2</span>${esc(v.zh2)}</p>`
+    : (v.zh ? `<p class="meaning">${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)}</p>` : "");
+  return `
+    <div class="vocab" data-term="${esc(String(v.term).toLowerCase())}">
       <h3>${esc(v.term)}
         ${v.phonetic ? `<span class="phonetic">${esc(v.phonetic)}</span>` : ""}
         <button class="say-word" data-say="${esc(v.term)}" title="朗讀單字" aria-label="朗讀單字">🔊</button>
@@ -215,15 +215,24 @@ function drawerHtml(a) {
       </h3>
       ${meanings}
     </div>`;
-  }).join("");
+}
+
+/* Non-modal bottom panel showing a single vocabulary entry. No backdrop:
+   the article stays scrollable and clickable while the panel is open. */
+function drawerHtml(a) {
+  const n = (a.vocab || []).length;
   return `
-    <button class="vocab-tab" id="vocabTab" aria-haspopup="dialog" aria-expanded="false" aria-controls="vocabDrawer">單字 ${(a.vocab || []).length}</button>
-    <div class="drawer-backdrop" id="drawerBackdrop"></div>
-    <aside class="drawer" id="vocabDrawer" role="dialog" aria-modal="true" aria-label="本篇單字">
-      <div class="drawer-handle" aria-hidden="true"></div>
-      <div class="drawer-head"><span>本篇單字</span>
-        <button class="drawer-close" id="drawerClose" aria-label="關閉單字表">✕</button></div>
-      <div class="drawer-body">${items}</div>
+    <button class="vocab-tab" id="vocabTab" aria-haspopup="dialog" aria-expanded="false" aria-controls="vocabDrawer">單字 ${n}</button>
+    <aside class="drawer" id="vocabDrawer" role="dialog" aria-modal="false" aria-label="本篇單字" aria-hidden="true">
+      <div class="drawer-head">
+        <span class="drawer-title">本篇單字 <span class="drawer-count" id="vocabCount"></span></span>
+        <span class="drawer-nav">
+          <button class="drawer-navbtn" id="vocabPrev" aria-label="上一個單字">‹</button>
+          <button class="drawer-navbtn" id="vocabNext" aria-label="下一個單字">›</button>
+          <button class="drawer-close" id="drawerClose" aria-label="關閉單字表">✕</button>
+        </span>
+      </div>
+      <div class="drawer-body" id="vocabBody"></div>
     </aside>`;
 }
 
@@ -272,41 +281,64 @@ if (typeof document !== "undefined") {
       });
     });
 
-    /* Vocabulary drawer */
-    const drawer = $("#vocabDrawer"), backdrop = $("#drawerBackdrop");
-    const setDrawer = open => {
-      drawer.classList.toggle("open", open);
-      backdrop.classList.toggle("open", open);
-      $("#vocabTab").setAttribute("aria-expanded", String(open));
-      document.body.style.overflow = open ? "hidden" : "";
-    };
-    $("#vocabTab").addEventListener("click", () => setDrawer(true));
-    $("#drawerClose").addEventListener("click", () => setDrawer(false));
-    backdrop.addEventListener("click", () => setDrawer(false));
-    document.addEventListener("keydown", e => { if (e.key === "Escape") setDrawer(false); });
-
-    /* Clicking a marked word in the article opens the drawer scrolled to
-       that word's entry, briefly highlighted. */
-    const openDrawerTo = term => {
-      const entry = drawer.querySelector(
-        `.vocab[data-term="${CSS.escape(String(term || "").toLowerCase())}"]`);
-      setDrawer(true);
-      if (!entry) return;
-      const body = drawer.querySelector(".drawer-body");
-      const scrollToEntry = () => {
-        if (body) {
-          const top = entry.getBoundingClientRect().top -
-            body.getBoundingClientRect().top + body.scrollTop - 8;
-          try { body.scrollTo({ top, behavior: "smooth" }); }
-          catch (e) { body.scrollTop = top; }
+    /* Vocabulary bottom panel: non-modal, single entry, no backdrop and
+       no body scroll lock — the article stays fully interactive. */
+    const drawer = $("#vocabDrawer");
+    const vocabList = a.vocab || [];
+    let vocabIndex = 0, vocabOpen = false;
+    const renderVocab = flash => {
+      const v = vocabList[vocabIndex];
+      $("#vocabBody").innerHTML = vocabEntryHtml(v);
+      $("#vocabCount").textContent = vocabList.length
+        ? (vocabIndex + 1) + " / " + vocabList.length : "";
+      const sayBtn = drawer.querySelector(".say-word");
+      if (sayBtn && !synth) { sayBtn.disabled = true; sayBtn.title = "此瀏覽器不支援朗讀"; }
+      if (flash) {
+        const entry = drawer.querySelector(".vocab");
+        if (entry) {
+          entry.classList.remove("flash");
+          void entry.offsetWidth;
+          entry.classList.add("flash");
+          setTimeout(() => entry.classList.remove("flash"), 1800);
         }
-        entry.classList.remove("flash");
-        void entry.offsetWidth; /* restart the highlight animation */
-        entry.classList.add("flash");
-        setTimeout(() => entry.classList.remove("flash"), 1800);
-      };
-      /* Wait for the slide-in transition so measurements are final. */
-      requestAnimationFrame(() => setTimeout(scrollToEntry, 60));
+      }
+      /* Reserve space at the page bottom so the panel never covers the
+         last sentences or nav, without blocking interaction. */
+      requestAnimationFrame(() => {
+        if (vocabOpen) {
+          document.documentElement.style.setProperty(
+            "--vocab-panel-h", drawer.offsetHeight + "px");
+        }
+      });
+    };
+    const setDrawer = open => {
+      vocabOpen = open;
+      drawer.classList.toggle("open", open);
+      drawer.setAttribute("aria-hidden", String(!open));
+      $("#vocabTab").setAttribute("aria-expanded", String(open));
+      document.body.classList.toggle("vocab-open", open);
+      if (open) renderVocab(false);
+    };
+    const showVocab = index => {
+      if (!vocabList.length) return;
+      vocabIndex = ((index % vocabList.length) + vocabList.length) % vocabList.length;
+      if (!vocabOpen) setDrawer(true);
+      renderVocab(true);
+    };
+    $("#vocabTab").addEventListener("click", () => setDrawer(!vocabOpen));
+    $("#drawerClose").addEventListener("click", () => setDrawer(false));
+    $("#vocabPrev").addEventListener("click", () => showVocab(vocabIndex - 1));
+    $("#vocabNext").addEventListener("click", () => showVocab(vocabIndex + 1));
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape" && vocabOpen) setDrawer(false);
+    });
+
+    /* Clicking a marked word opens the panel at that word; clicking
+       another marked word while open just switches the entry. */
+    const openDrawerTo = term => {
+      const i = vocabList.findIndex(
+        v => String(v.term).toLowerCase() === String(term || "").toLowerCase());
+      showVocab(i >= 0 ? i : vocabIndex);
     };
     document.querySelectorAll(".vocab-mark").forEach(mark => {
       mark.addEventListener("click", () => openDrawerTo(mark.dataset.term));
@@ -386,6 +418,13 @@ if (typeof document !== "undefined") {
       markReading(row);
       speak(b.dataset.say, b.dataset.voice, row);
     }));
+    /* Panel entry is re-rendered on switch, so delegate its speaker. */
+    drawer.addEventListener("click", e => {
+      const b = e.target.closest(".say-word");
+      if (!b || b.disabled) return;
+      try { synth.cancel(); } catch (err) { /* ignore */ }
+      speak(b.dataset.say, "A", null);
+    });
     $("#playAll").addEventListener("click", () => {
       try { synth.cancel(); } catch (e) { /* ignore */ }
       const rows = document.querySelectorAll(".sent");
@@ -402,5 +441,5 @@ if (typeof document !== "undefined") {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { esc, getSynth, markVocab, lemmaFor, dialogueLines, listHtml, articleHtml, toolbarHtml, drawerHtml };
+  module.exports = { esc, getSynth, markVocab, lemmaFor, dialogueLines, listHtml, articleHtml, toolbarHtml, drawerHtml, vocabEntryHtml };
 }
