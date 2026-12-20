@@ -16,21 +16,74 @@ function getSynth() {
   return null;
 }
 
-/* Mark vocabulary terms in an English sentence: blue + dotted underline. */
+/* Irregular inflected forms -> lemma, for mapping a marked word in the
+   text back to its vocabulary drawer entry. */
+const IRREGULAR = {
+  caught: "catch", fell: "fall", built: "build", took: "take", taught: "teach",
+  bought: "buy", brought: "bring", thought: "think", found: "find", lost: "lose",
+  paid: "pay", sold: "sell", told: "tell", kept: "keep", slept: "sleep",
+  wore: "wear", won: "win", ran: "run", grew: "grow", drove: "drive",
+  rode: "ride", wrote: "write", spoke: "speak", broke: "break", chose: "choose",
+  went: "go", came: "come", saw: "see", gave: "give", made: "make",
+  children: "child", people: "person", men: "man", women: "woman",
+  feet: "foot", teeth: "tooth", mice: "mouse", geese: "goose",
+  better: "good", best: "good", worse: "bad", worst: "bad",
+  died: "die", dying: "die", lying: "lie", tying: "tie",
+  burnt: "burn", learnt: "learn", leapt: "leap"
+};
+
+/* Map a matched surface form to its dictionary term (lemma). */
+function lemmaFor(surface, terms) {
+  const s = String(surface || "").toLowerCase();
+  const byLower = {};
+  (terms || []).forEach(t => { byLower[String(t).toLowerCase()] = t; });
+  if (byLower[s]) return byLower[s];
+  if (IRREGULAR[s] && byLower[IRREGULAR[s]]) return byLower[IRREGULAR[s]];
+  const candidates = [];
+  if (s.endsWith("ies") && s.length > 3) candidates.push(s.slice(0, -3) + "y");
+  if (s.endsWith("ing") && s.length > 4) {
+    const stem = s.slice(0, -3);
+    candidates.push(stem, stem + "e");
+    if (/(.)\1$/.test(stem)) candidates.push(stem.slice(0, -1));
+  }
+  if (s.endsWith("ed") && s.length > 3) {
+    const stem = s.slice(0, -2);
+    candidates.push(stem, stem + "e", s.slice(0, -1));
+    if (/(.)\1$/.test(stem)) candidates.push(stem.slice(0, -1));
+  }
+  if (s.endsWith("es") && s.length > 3) candidates.push(s.slice(0, -2));
+  if (s.endsWith("s") && s.length > 2) candidates.push(s.slice(0, -1));
+  if (s.endsWith("d") && s.length > 2) candidates.push(s.slice(0, -1));
+  for (const c of candidates) if (byLower[c]) return byLower[c];
+  /* Multi-word terms: try stripping a suffix from the last word. */
+  for (const t of terms || []) {
+    const lt = String(t).toLowerCase();
+    if (lt.includes(" ") && (s === lt + "s" || s === lt + "es" || s === lt + "ed")) return t;
+  }
+  return surface;
+}
+
+/* Mark vocabulary terms in an English sentence: blue + dotted underline,
+   clickable to open the drawer at that word. */
 function markVocab(en, terms) {
   const clean = [...new Set((terms || []).map(t => String(t || "").trim()).filter(Boolean))]
     .sort((a, b) => b.length - a.length);
   if (!clean.length) return esc(en);
+  const irregularForms = Object.keys(IRREGULAR)
+    .filter(f => clean.some(t => t.toLowerCase() === IRREGULAR[f]));
   const pattern = clean.map(t => {
     const base = t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     return /^[A-Za-z][A-Za-z'-]*$/.test(t) ? base + "(?:s|es|ed|d|ing)?" : base;
-  }).join("|");
+  }).concat(irregularForms).join("|");
   const re = new RegExp("\\b(" + pattern + ")\\b", "gi");
   let out = "", last = 0, m;
   const text = String(en ?? "");
   while ((m = re.exec(text)) !== null) {
     out += esc(text.slice(last, m.index));
-    out += '<span class="vocab-mark">' + esc(m[0]) + "</span>";
+    const lemma = lemmaFor(m[0], clean);
+    out += '<span class="vocab-mark" role="button" tabindex="0" data-term="' + esc(lemma) +
+      '" title="查看單字 ' + esc(lemma) + '" aria-label="查看單字 ' + esc(lemma) + '">' +
+      esc(m[0]) + "</span>";
     last = m.index + m[0].length;
     if (m.index === re.lastIndex) re.lastIndex++;
   }
@@ -145,18 +198,24 @@ function toolbarHtml(a) {
 }
 
 function drawerHtml(a) {
-  const items = (a.vocab || []).map(v => `
-    <div class="vocab">
+  const items = (a.vocab || []).map((v, i) => {
+    /* zh is the sense used in this article; zh2 is a second common sense.
+       Example sentences are intentionally not shown in the drawer. */
+    const meanings = v.zh2
+      ? `<p class="meaning"><span class="meaning-num">1</span>${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)} <span class="in-article">本文意思</span></p>
+         <p class="meaning meaning-2"><span class="meaning-num">2</span>${esc(v.zh2)}</p>`
+      : (v.zh ? `<p class="meaning">${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)}</p>` : "");
+    return `
+    <div class="vocab" id="vocab-${i}" data-term="${esc(String(v.term).toLowerCase())}">
       <h3>${esc(v.term)}
         ${v.phonetic ? `<span class="phonetic">${esc(v.phonetic)}</span>` : ""}
         <button class="say-word" data-say="${esc(v.term)}" title="朗讀單字" aria-label="朗讀單字">🔊</button>
         ${v.level ? `<span class="level">${esc(v.level)}</span>` : ""}
         ${v.source === "icrt" ? `<span class="level icrt">ICRT</span>` : ""}
       </h3>
-      ${v.zh ? `<p class="meaning">${esc(v.pos ? v.pos + " " : "")}${esc(v.zh)}</p>` : ""}
-      ${(v.examples || []).map(e =>
-        `<p class="ex">${esc(e.en)}${e.zh ? `<br><span class="zh">${esc(e.zh)}</span>` : ""}</p>`).join("")}
-    </div>`).join("");
+      ${meanings}
+    </div>`;
+  }).join("");
   return `
     <button class="vocab-tab" id="vocabTab" aria-haspopup="true">單字 ${(a.vocab || []).length}</button>
     <div class="drawer-backdrop" id="drawerBackdrop"></div>
@@ -222,6 +281,39 @@ if (typeof document !== "undefined") {
     $("#drawerClose").addEventListener("click", () => setDrawer(false));
     backdrop.addEventListener("click", () => setDrawer(false));
     document.addEventListener("keydown", e => { if (e.key === "Escape") setDrawer(false); });
+
+    /* Clicking a marked word in the article opens the drawer scrolled to
+       that word's entry, briefly highlighted. */
+    const openDrawerTo = term => {
+      const entry = drawer.querySelector(
+        `.vocab[data-term="${CSS.escape(String(term || "").toLowerCase())}"]`);
+      setDrawer(true);
+      if (!entry) return;
+      const body = drawer.querySelector(".drawer-body");
+      const scrollToEntry = () => {
+        if (body) {
+          const top = entry.getBoundingClientRect().top -
+            body.getBoundingClientRect().top + body.scrollTop - 8;
+          try { body.scrollTo({ top, behavior: "smooth" }); }
+          catch (e) { body.scrollTop = top; }
+        }
+        entry.classList.remove("flash");
+        void entry.offsetWidth; /* restart the highlight animation */
+        entry.classList.add("flash");
+        setTimeout(() => entry.classList.remove("flash"), 1800);
+      };
+      /* Wait for the slide-in transition so measurements are final. */
+      requestAnimationFrame(() => setTimeout(scrollToEntry, 60));
+    };
+    document.querySelectorAll(".vocab-mark").forEach(mark => {
+      mark.addEventListener("click", () => openDrawerTo(mark.dataset.term));
+      mark.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openDrawerTo(mark.dataset.term);
+        }
+      });
+    });
 
     /* Quiz */
     const checkBtn = $("#check");
@@ -307,5 +399,5 @@ if (typeof document !== "undefined") {
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { esc, getSynth, markVocab, dialogueLines, listHtml, articleHtml, toolbarHtml, drawerHtml };
+  module.exports = { esc, getSynth, markVocab, lemmaFor, dialogueLines, listHtml, articleHtml, toolbarHtml, drawerHtml };
 }

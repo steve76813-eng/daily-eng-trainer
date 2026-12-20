@@ -147,6 +147,14 @@ button{font-family:inherit}
   color:#1D5FBF;
   text-decoration:underline dotted #1D5FBF 1.5px;
   text-underline-offset:3px;
+  cursor:pointer;
+  border-radius:4px;
+  padding:0 1px;
+  -webkit-tap-highlight-color:rgba(29,95,191,.18);
+}
+.sent .en .vocab-mark:hover,.sent .en .vocab-mark:focus-visible{
+  background:#DCE9FA;
+  outline:none;
 }
 .sent .zh{font-size:16px;line-height:1.55;color:#7d7260;margin-top:2px}
 .sent.reading{background:#EAF4DA;box-shadow:inset 3px 0 0 #4C9440}
@@ -223,7 +231,13 @@ body.hide-zh .sent .zh,body.hide-zh .para-zh{display:none}
 }
 .drawer-close{border:none;background:none;font-size:20px;color:#2F6B2F;cursor:pointer;padding:2px 6px}
 .drawer-body{overflow-y:auto;padding:6px 18px 28px}
-.vocab{padding:14px 0;border-bottom:1px solid #EAE3C8}
+.vocab{padding:14px 8px;margin:0 -8px;border-bottom:1px solid #EAE3C8;border-radius:10px;scroll-margin-top:8px}
+.vocab.flash{animation:vocab-flash 1.8s ease-out}
+@keyframes vocab-flash{
+  0%{background:#F6E3A1;box-shadow:inset 3px 0 0 #C9972B}
+  60%{background:#FBF0C8;box-shadow:inset 3px 0 0 #C9972B}
+  100%{background:transparent;box-shadow:none}
+}
 .vocab h3{margin:0 0 4px;font-size:20px;color:#24241f;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .vocab .phonetic{font-size:15px;color:#8a7f63;font-weight:400}
 .vocab .level{
@@ -233,9 +247,19 @@ body.hide-zh .sent .zh,body.hide-zh .para-zh{display:none}
 .vocab .level.icrt{background:#C9972B;border-color:#C9972B}
 .vocab .say-word{border:none;background:none;cursor:pointer;font-size:17px;color:#4C9440;padding:0}
 .vocab .say-word:disabled{opacity:.35;cursor:not-allowed}
-.vocab .meaning{color:#9A6B2F;font-size:16.5px;margin:2px 0 6px}
-.vocab .ex{margin:6px 0 6px 14px;font-size:16px;line-height:1.55}
-.vocab .ex .zh{color:#7d7260;font-size:15px}
+.vocab .meaning{color:#9A6B2F;font-size:16.5px;margin:2px 0 4px}
+.vocab .meaning-2{color:#7d7260}
+.vocab .meaning-num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:19px;height:19px;margin-right:7px;vertical-align:-3px;
+  background:#E3F0D2;color:#2F6B2F;border:1px solid #C9DFB0;border-radius:50%;
+  font-size:12.5px;font-weight:700;
+}
+.vocab .meaning-2 .meaning-num{background:#EFF0E2;color:#8a7f63;border-color:#E0E1CE}
+.vocab .in-article{
+  font-size:12.5px;font-weight:700;color:#fff;background:#4C9440;
+  border-radius:999px;padding:1px 8px;margin-left:4px;vertical-align:1px;
+}
 
 /* ---------- Desktop ---------- */
 @media (min-width:760px){

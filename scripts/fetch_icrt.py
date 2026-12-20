@@ -171,6 +171,11 @@ def merge_preserved(old, art):
             for k in ("level", "phonetic", "pos"):
                 if ov.get(k) and not v.get(k):
                     v[k] = ov[k]
+            # Curated meanings win over the raw fetch: zh is the sense used
+            # in the article, zh2 a second common sense (drawer display).
+            for k in ("zh", "zh2"):
+                if ov.get(k):
+                    v[k] = ov[k]
         for e in v.get("examples", []):
             if not e.get("zh") and ex_zh.get(e["en"]):
                 e["zh"] = ex_zh[e["en"]].pop(0)

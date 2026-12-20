@@ -256,7 +256,7 @@
    "vocab": [
     {
      "term": "catch",
-     "zh": "捕捉。",
+     "zh": "捕捉",
      "examples": [
       {
        "en": "I’ve got to go! Time to catch some little monsters.",
@@ -271,11 +271,12 @@
        "zh": "那還用說！ 我越來越厲害了！"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "接住"
     },
     {
      "term": "real",
-     "zh": "真實的。",
+     "zh": "真實的",
      "examples": [
       {
        "en": "Please do something real!",
@@ -290,7 +291,7 @@
     },
     {
      "term": "monster",
-     "zh": "怪物。",
+     "zh": "怪物",
      "examples": [
       {
        "en": "But the monsters aren't real!",
@@ -305,7 +306,7 @@
     },
     {
      "term": "trade",
-     "zh": "交換。",
+     "zh": "交換",
      "examples": [
       {
        "en": "Can I play, too?",
@@ -316,7 +317,8 @@
        "zh": "你拿幾本漫畫書來交換我的小怪物才行。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "貿易"
     },
     {
      "term": "creature",
@@ -332,7 +334,7 @@
      "level": "A2",
      "phonetic": "/ɡruːp/",
      "pos": "n.",
-     "zh": "群體；一組",
+     "zh": "一群",
      "source": "cefr",
      "examples": []
     },
@@ -343,7 +345,8 @@
      "pos": "v.",
      "zh": "移動",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "搬家"
     },
     {
      "term": "video game",
@@ -361,7 +364,8 @@
      "pos": "n.",
      "zh": "玩家",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "球員"
     },
     {
      "term": "train",
@@ -370,7 +374,8 @@
      "pos": "v.",
      "zh": "訓練",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "火車"
     },
     {
      "term": "famous",
@@ -395,9 +400,10 @@
      "level": "A2",
      "phonetic": "/ˈmoʊbl/",
      "pos": "adj.",
-     "zh": "行動的；手機的",
+     "zh": "手機的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "行動的"
     },
     {
      "term": "everywhere",
@@ -422,9 +428,10 @@
      "level": "A2",
      "phonetic": "/faɪt/",
      "pos": "v.",
-     "zh": "打鬥；戰鬥",
+     "zh": "戰鬥",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "爭吵"
     },
     {
      "term": "kid",
@@ -433,7 +440,8 @@
      "pos": "n.",
      "zh": "小孩",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "開玩笑"
     },
     {
      "term": "toy",
@@ -451,7 +459,8 @@
      "pos": "n.",
      "zh": "秋天（美式）",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "跌倒"
     },
     {
      "term": "car",
@@ -460,14 +469,15 @@
      "pos": "n.",
      "zh": "車廂（火車）",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "汽車"
     },
     {
      "term": "inside",
      "level": "A2",
      "phonetic": "/ɪnˈsaɪd/",
      "pos": "n.",
-     "zh": "內部；裡面",
+     "zh": "裡面",
      "source": "cefr",
      "examples": []
     },
@@ -476,7 +486,7 @@
      "level": "A2",
      "phonetic": "/ˌaʊtˈsaɪd/",
      "pos": "n.",
-     "zh": "外部；外面",
+     "zh": "外面",
      "source": "cefr",
      "examples": []
     },
@@ -494,18 +504,20 @@
      "level": "A2",
      "phonetic": "/əˈraʊnd/",
      "pos": "adv.",
-     "zh": "四處；到處",
+     "zh": "到處",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "周圍"
     },
     {
      "term": "show",
      "level": "A2",
      "phonetic": "/ʃoʊ/",
      "pos": "n.",
-     "zh": "節目；表演",
+     "zh": "節目",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "展示"
     },
     {
      "term": "comic book",
@@ -750,7 +762,7 @@
    "vocab": [
     {
      "term": "shop",
-     "zh": "買東西。",
+     "zh": "買東西",
      "examples": [
       {
        "en": "Would you like to go shopping with me tomorrow?",
@@ -761,11 +773,12 @@
        "zh": "明天？我不行。I’m watching a baseball game. 我要看棒球賽。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "商店"
     },
     {
      "term": "fan",
-     "zh": "球迷。",
+     "zh": "球迷",
      "examples": [
       {
        "en": "Which team are you a fan of?",
@@ -780,11 +793,12 @@
        "zh": "他們不如叫自己貓咪隊。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "電扇"
     },
     {
      "term": "weather",
-     "zh": "天氣。",
+     "zh": "天氣",
      "examples": [
       {
        "en": "They've only lost two games this season!",
@@ -803,7 +817,7 @@
     },
     {
      "term": "home run",
-     "zh": "全壘打。",
+     "zh": "全壘打",
      "examples": [
       {
        "en": "You'd rather sit in the rain watching baseball",
@@ -834,16 +848,17 @@
      "level": "A2",
      "phonetic": "/hɑːrd/",
      "pos": "adv.",
-     "zh": "猛烈地；很大地（如下大雨）",
+     "zh": "猛烈地",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "堅硬的"
     },
     {
      "term": "exciting",
      "level": "A2",
      "phonetic": "/ɪkˈsaɪtɪŋ/",
      "pos": "adj.",
-     "zh": "刺激的；令人興奮的",
+     "zh": "刺激的",
      "source": "cefr",
      "examples": []
     },
@@ -863,7 +878,8 @@
      "pos": "v.",
      "zh": "飛",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "蒼蠅"
     },
     {
      "term": "far",
@@ -897,16 +913,17 @@
      "level": "A2",
      "phonetic": "/ker/",
      "pos": "v.",
-     "zh": "在意；關心",
+     "zh": "在意",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "照顧"
     },
     {
      "term": "wet",
      "level": "A2",
      "phonetic": "/wet/",
      "pos": "adj.",
-     "zh": "濕的；被淋濕的",
+     "zh": "濕的",
      "source": "cefr",
      "examples": []
     },
@@ -915,9 +932,10 @@
      "level": "A2",
      "phonetic": "/ˈredi/",
      "pos": "adj.",
-     "zh": "準備好的；完工的",
+     "zh": "完工的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "準備好的"
     },
     {
      "term": "indoor",
@@ -933,7 +951,7 @@
      "level": "B1",
      "phonetic": "/ˈsteɪdiəm/",
      "pos": "n.",
-     "zh": "體育場；球場",
+     "zh": "體育場",
      "source": "cefr",
      "examples": []
     },
@@ -960,18 +978,20 @@
      "level": "B1",
      "phonetic": "/prəˈfeʃənl/",
      "pos": "adj.",
-     "zh": "職業的；專業的",
+     "zh": "職業的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "專業的"
     },
     {
      "term": "team",
      "level": "A2",
      "phonetic": "/tiːm/",
      "pos": "n.",
-     "zh": "球隊；團隊",
+     "zh": "球隊",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "團隊"
     },
     {
      "term": "shopping mall",
@@ -987,9 +1007,10 @@
      "level": "A2",
      "phonetic": "/steɪ/",
      "pos": "v.",
-     "zh": "停留；住宿",
+     "zh": "住宿",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "停留"
     },
     {
      "term": "inside",
@@ -1014,9 +1035,10 @@
      "level": "B2",
      "phonetic": "/doʊm/",
      "pos": "n.",
-     "zh": "圓頂建築；巨蛋",
+     "zh": "巨蛋",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "圓頂"
     }
    ],
    "vocabReview": null,
@@ -1252,7 +1274,7 @@
    "vocab": [
     {
      "term": "clock",
-     "zh": "鐘。",
+     "zh": "時鐘",
      "examples": [
       {
        "en": "Work is boring.",
@@ -1275,7 +1297,7 @@
     },
     {
      "term": "time",
-     "zh": "時間。",
+     "zh": "時間",
      "examples": [
       {
        "en": "I like that one! Tell me another.",
@@ -1294,11 +1316,12 @@
        "zh": "謝謝！"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "次"
     },
     {
      "term": "faster",
-     "zh": "比較快的。",
+     "zh": "更快的",
      "examples": [
       {
        "en": "You know, time really goes faster when you're having fun.",
@@ -1309,7 +1332,7 @@
     },
     {
      "term": "hour",
-     "zh": "小時。",
+     "zh": "小時",
      "examples": [
       {
        "en": "Let’s spend an hour every day telling jokes!",
@@ -1329,7 +1352,8 @@
      "pos": "n.",
      "zh": "秒",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "第二"
     },
     {
      "term": "important",
@@ -1374,23 +1398,25 @@
      "pos": "n.",
      "zh": "地球",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "泥土"
     },
     {
      "term": "turn",
      "level": "A2",
      "phonetic": "/tɜːrn/",
      "pos": "v.",
-     "zh": "轉動；旋轉",
+     "zh": "轉動",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "轉彎"
     },
     {
      "term": "slowly",
      "level": "A2",
      "phonetic": "/ˈsloʊli/",
      "pos": "adv.",
-     "zh": "慢慢地；緩慢地",
+     "zh": "慢慢地",
      "source": "cefr",
      "examples": []
     },
@@ -1399,7 +1425,7 @@
      "level": "B1",
      "phonetic": "/ˈekstrə/",
      "pos": "adj.",
-     "zh": "額外的；多出來的",
+     "zh": "額外的",
      "source": "cefr",
      "examples": []
     },
@@ -1417,7 +1443,7 @@
      "level": "A2",
      "phonetic": "/æd/",
      "pos": "v.",
-     "zh": "加上；增加",
+     "zh": "加上",
      "source": "cefr",
      "examples": []
     },
@@ -1426,7 +1452,7 @@
      "level": "B1",
      "phonetic": "/æd ʌp/",
      "pos": "phr. v.",
-     "zh": "加總；累積",
+     "zh": "累積",
      "source": "cefr",
      "examples": []
     },
@@ -1435,9 +1461,10 @@
      "level": "B2",
      "phonetic": "/liːp/",
      "pos": "adj.",
-     "zh": "閏的（如閏秒、閏小時）",
+     "zh": "閏的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "跳躍"
     },
     {
      "term": "keep",
@@ -1446,16 +1473,18 @@
      "pos": "v.",
      "zh": "繼續（做某事）",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保留"
     },
     {
      "term": "fix",
      "level": "A2",
      "phonetic": "/fɪks/",
      "pos": "v.",
-     "zh": "修理；修好",
+     "zh": "修理",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "固定"
     },
     {
      "term": "agree",
@@ -1471,7 +1500,7 @@
      "level": "A2",
      "phonetic": "/ˈevriwʌn/",
      "pos": "pron.",
-     "zh": "每個人；大家",
+     "zh": "每個人",
      "source": "cefr",
      "examples": []
     },
@@ -1720,7 +1749,7 @@
    "vocab": [
     {
      "term": "visit",
-     "zh": "拜訪。",
+     "zh": "參觀",
      "examples": [
       {
        "en": "We’re going to visit a ranch and ride horses there tomorrow.",
@@ -1739,11 +1768,12 @@
        "zh": "應該很好玩。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "拜訪"
     },
     {
      "term": "young",
-     "zh": "年輕的。",
+     "zh": "年輕的",
      "examples": [
       {
        "en": "I rode horses before, you know.",
@@ -1766,7 +1796,7 @@
     },
     {
      "term": "fall",
-     "zh": "掉落。",
+     "zh": "跌落",
      "examples": [
       {
        "en": "Were you good at it?",
@@ -1785,11 +1815,12 @@
        "zh": "沒錯，馬還跑了。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "秋天"
     },
     {
      "term": "walk",
-     "zh": "走路。",
+     "zh": "走路",
      "examples": [
       {
        "en": "What about you?",
@@ -1833,7 +1864,7 @@
      "level": "A2",
      "phonetic": "/ˈvɪzɪtər/",
      "pos": "n.",
-     "zh": "遊客；訪客",
+     "zh": "遊客",
      "source": "cefr",
      "examples": []
     },
@@ -1844,16 +1875,18 @@
      "pos": "v.",
      "zh": "付錢",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "薪水"
     },
     {
      "term": "ride",
      "level": "A2",
      "phonetic": "/raɪd/",
      "pos": "v.",
-     "zh": "搭乘；騎",
+     "zh": "搭乘",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "騎"
     },
     {
      "term": "horse",
@@ -1878,9 +1911,10 @@
      "level": "A2",
      "phonetic": "/ˈdraɪvər/",
      "pos": "n.",
-     "zh": "駕駛；車伕",
+     "zh": "車伕",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "司機"
     },
     {
      "term": "pull",
@@ -1905,9 +1939,10 @@
      "level": "A2",
      "phonetic": "/hɑːrd/",
      "pos": "adv.",
-     "zh": "辛苦地；努力地",
+     "zh": "辛苦地",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "堅硬的"
     },
     {
      "term": "safe",
@@ -1916,16 +1951,18 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "share",
      "level": "A2",
      "phonetic": "/ʃer/",
      "pos": "v.",
-     "zh": "共用；分享",
+     "zh": "共用",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "分享"
     },
     {
      "term": "road",
@@ -1941,7 +1978,7 @@
      "level": "A2",
      "phonetic": "/skerd/",
      "pos": "adj.",
-     "zh": "害怕的；受驚嚇的",
+     "zh": "受驚嚇的",
      "source": "cefr",
      "examples": []
     },
@@ -1950,7 +1987,7 @@
      "level": "A2",
      "phonetic": "/daɪ/",
      "pos": "v.",
-     "zh": "死亡；過世",
+     "zh": "死亡",
      "source": "cefr",
      "examples": []
     },
@@ -1961,14 +1998,15 @@
      "pos": "n.",
      "zh": "法律",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "定律"
     },
     {
      "term": "soon",
      "level": "A2",
      "phonetic": "/suːn/",
      "pos": "adv.",
-     "zh": "很快；不久",
+     "zh": "很快",
      "source": "cefr",
      "examples": []
     },
@@ -1979,14 +2017,15 @@
      "pos": "v.",
      "zh": "想念",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "錯過"
     },
     {
      "term": "everyone",
      "level": "A2",
      "phonetic": "/ˈevriwʌn/",
      "pos": "pron.",
-     "zh": "每個人；大家",
+     "zh": "每個人",
      "source": "cefr",
      "examples": []
     }
@@ -2276,7 +2315,7 @@
    "vocab": [
     {
      "term": "plan",
-     "zh": "計畫。",
+     "zh": "計畫",
      "examples": [
       {
        "en": "What do you think of the plan to cut down trees and build a bike lane?",
@@ -2291,7 +2330,7 @@
     },
     {
      "term": "cut down",
-     "zh": "砍掉。",
+     "zh": "砍掉",
      "examples": [
       {
        "en": "Well, I don’t like it.",
@@ -2314,7 +2353,7 @@
     },
     {
      "term": "park",
-     "zh": "公園。",
+     "zh": "公園",
      "examples": [
       {
        "en": "I’m happy biking in the park.",
@@ -2325,11 +2364,12 @@
        "zh": "你在同一個地方騎不會覺得無聊嗎？"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "停車"
     },
     {
      "term": "firefly",
-     "zh": "螢火蟲。",
+     "zh": "螢火蟲",
      "examples": [
       {
        "en": "Not at all!",
@@ -2351,7 +2391,7 @@
      "level": "B1",
      "phonetic": "/flʌd/",
      "pos": "n.",
-     "zh": "水災；洪水",
+     "zh": "水災",
      "source": "cefr",
      "examples": []
     },
@@ -2362,7 +2402,8 @@
      "pos": "v.",
      "zh": "造成",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "原因"
     },
     {
      "term": "plant",
@@ -2371,16 +2412,18 @@
      "pos": "v.",
      "zh": "種植",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "植物"
     },
     {
      "term": "grow",
      "level": "A2",
      "phonetic": "/ɡrəʊ/",
      "pos": "v.",
-     "zh": "生長；長大",
+     "zh": "長大",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "種植"
     },
     {
      "term": "forest",
@@ -2396,7 +2439,7 @@
      "level": "A2",
      "phonetic": "/ˈɡrænmɑː/",
      "pos": "n.",
-     "zh": "阿嬤；奶奶",
+     "zh": "阿嬤",
      "source": "cefr",
      "examples": []
     },
@@ -2441,9 +2484,10 @@
      "level": "B1",
      "phonetic": "/faɪt/",
      "pos": "v.",
-     "zh": "對抗；奮力反對",
+     "zh": "對抗",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "打架"
     },
     {
      "term": "join",
@@ -2452,7 +2496,8 @@
      "pos": "v.",
      "zh": "加入",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "連接"
     },
     {
      "term": "council",
@@ -2477,7 +2522,7 @@
      "level": "A2",
      "phonetic": "/tʃuːz/",
      "pos": "v.",
-     "zh": "選擇；決定",
+     "zh": "選擇",
      "source": "cefr",
      "examples": []
     },
@@ -2486,9 +2531,10 @@
      "level": "A2",
      "phonetic": "/seɪv/",
      "pos": "v.",
-     "zh": "拯救；保護",
+     "zh": "保護",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "存錢"
     },
     {
      "term": "bring",
@@ -2515,7 +2561,8 @@
      "pos": "v.",
      "zh": "保留",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "繼續"
     },
     {
      "term": "try",
@@ -2881,7 +2928,7 @@
    "vocab": [
     {
      "term": "jellyfish",
-     "zh": "水母。",
+     "zh": "水母",
      "examples": [
       {
        "en": "My son once got stung by a jellyfish.",
@@ -2904,7 +2951,7 @@
     },
     {
      "term": "pull",
-     "zh": "拉。",
+     "zh": "拉",
      "examples": [
       {
        "en": "Poor kid!",
@@ -2923,7 +2970,7 @@
     },
     {
      "term": "nearby",
-     "zh": "附近。",
+     "zh": "附近",
      "examples": [
       {
        "en": "Was there a nurse nearby?",
@@ -2938,7 +2985,7 @@
     },
     {
      "term": "swim",
-     "zh": "游泳。",
+     "zh": "游泳",
      "examples": [
       {
        "en": "Was your son okay?",
@@ -3032,7 +3079,7 @@
      "level": "B1",
      "phonetic": "/ɪˌlekˈtrɪsəti/",
      "pos": "n.",
-     "zh": "電；電力",
+     "zh": "電力",
      "source": "cefr",
      "examples": []
     },
@@ -3041,9 +3088,10 @@
      "level": "B1",
      "phonetic": "/kuːl daʊn/",
      "pos": "phr. v.",
-     "zh": "降溫；冷卻下來",
+     "zh": "降溫",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "冷靜下來"
     },
     {
      "term": "easily",
@@ -3059,7 +3107,7 @@
      "level": "A2",
      "phonetic": "/ˈwɜːkər/",
      "pos": "n.",
-     "zh": "工作人員；工人",
+     "zh": "工作人員",
      "source": "cefr",
      "examples": []
     },
@@ -3070,16 +3118,18 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "cost",
      "level": "A2",
      "phonetic": "/kɒst/",
      "pos": "v.",
-     "zh": "花費；需要（金錢）",
+     "zh": "花費",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "費用"
     },
     {
      "term": "scientist",
@@ -3113,9 +3163,10 @@
      "level": "A2",
      "phonetic": "/kætʃ/",
      "pos": "v.",
-     "zh": "抓；捕捉",
+     "zh": "捕捉",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "趕上（公車）"
     },
     {
      "term": "swimmer",
@@ -3131,18 +3182,20 @@
      "level": "A2",
      "phonetic": "/strɒŋ/",
      "pos": "adj.",
-     "zh": "強壯的；有力的",
+     "zh": "擅長的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "強壯的"
     },
     {
      "term": "stay",
      "level": "A2",
      "phonetic": "/steɪ/",
      "pos": "v.",
-     "zh": "保持；維持",
+     "zh": "保持",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "停留"
     },
     {
      "term": "warm",
@@ -3151,7 +3204,8 @@
      "pos": "adj.",
      "zh": "溫暖的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "熱情的"
     }
    ],
    "vocabReview": "今天學到哪些單字？ jellyfish水母 pull拉 nearby附近 swim游泳",
@@ -3399,7 +3453,7 @@
    "vocab": [
     {
      "term": "burn",
-     "zh": "燃燒。",
+     "zh": "燃燒",
      "examples": [
       {
        "en": "Did you hear about the fire last night?",
@@ -3414,11 +3468,12 @@
        "zh": "難怪我好像聽到警笛聲。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "燒傷"
     },
     {
      "term": "night",
-     "zh": "夜晚。",
+     "zh": "夜晚",
      "examples": [
       {
        "en": "Were you awake?",
@@ -3445,7 +3500,7 @@
     },
     {
      "term": "everyone",
-     "zh": "每個人。",
+     "zh": "每個人",
      "examples": [
       {
        "en": "So what happened?",
@@ -3464,7 +3519,7 @@
     },
     {
      "term": "father",
-     "zh": "父親。",
+     "zh": "父親",
      "examples": [
       {
        "en": "I wonder what the father was cooking.",
@@ -3482,9 +3537,10 @@
      "level": "A2",
      "phonetic": "/steɪ/",
      "pos": "v.",
-     "zh": "住；待",
+     "zh": "住",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保持"
     },
     {
      "term": "kind",
@@ -3493,7 +3549,8 @@
      "pos": "adj.",
      "zh": "善良的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "種類"
     },
     {
      "term": "take care of",
@@ -3502,7 +3559,8 @@
      "pos": "phr. v.",
      "zh": "照顧",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "處理"
     },
     {
      "term": "drive",
@@ -3536,9 +3594,10 @@
      "level": "A2",
      "phonetic": "/ˈfaɪər/",
      "pos": "n.",
-     "zh": "火；火災",
+     "zh": "火災",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "解僱"
     },
     {
      "term": "on fire",
@@ -3599,7 +3658,7 @@
      "level": "B1",
      "phonetic": "/ɡet aʊt/",
      "pos": "phr. v.",
-     "zh": "出去；逃出去",
+     "zh": "逃出去",
      "source": "cefr",
      "examples": []
     },
@@ -3617,7 +3676,7 @@
      "level": "A2",
      "phonetic": "/ˈevriθɪŋ/",
      "pos": "pron.",
-     "zh": "一切；所有東西",
+     "zh": "一切",
      "source": "cefr",
      "examples": []
     },
@@ -3628,7 +3687,8 @@
      "pos": "v.",
      "zh": "失去",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "輸（比賽）"
     },
     {
      "term": "lucky",
@@ -3646,7 +3706,8 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "build",
@@ -3932,7 +3993,7 @@
    "vocab": [
     {
      "term": "learn",
-     "zh": "學習。",
+     "zh": "學習",
      "examples": [
       {
        "en": "I’m adopting a rescue dog.",
@@ -3951,7 +4012,7 @@
     },
     {
      "term": "earthquake",
-     "zh": "地震。",
+     "zh": "地震",
      "examples": [
       {
        "en": "So you want a friendly dog.",
@@ -3966,7 +4027,7 @@
     },
     {
      "term": "disaster",
-     "zh": "災難。",
+     "zh": "災難",
      "examples": [
       {
        "en": "But we don’t have many big earthquakes here.",
@@ -3981,7 +4042,7 @@
     },
     {
      "term": "scared",
-     "zh": "害怕。",
+     "zh": "害怕",
      "examples": [
       {
        "en": "I didn’t know you were so scared of disasters!",
@@ -3999,7 +4060,7 @@
      "level": "B1",
      "phonetic": "/ˈnæʃənəl/",
      "pos": "adj.",
-     "zh": "國家的；全國的",
+     "zh": "國家的",
      "source": "cefr",
      "examples": []
     },
@@ -4008,7 +4069,7 @@
      "level": "B1",
      "phonetic": "/ɡɑːd/",
      "pos": "n.",
-     "zh": "衛隊；警衛",
+     "zh": "衛隊",
      "source": "cefr",
      "examples": []
     },
@@ -4028,14 +4089,15 @@
      "pos": "adj.",
      "zh": "強壯的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "強烈的"
     },
     {
      "term": "flood",
      "level": "B1",
      "phonetic": "/flʌd/",
      "pos": "n.",
-     "zh": "水災；洪水",
+     "zh": "水災",
      "source": "cefr",
      "examples": []
     },
@@ -4053,9 +4115,10 @@
      "level": "B1",
      "phonetic": "/weɪ/",
      "pos": "v.",
-     "zh": "重；重量為",
+     "zh": "重量為",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "稱重"
     },
     {
      "term": "kilogram",
@@ -4091,14 +4154,15 @@
      "pos": "n.",
      "zh": "岩石",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "搖滾樂"
     },
     {
      "term": "wear",
      "level": "A2",
      "phonetic": "/weər/",
      "pos": "v.",
-     "zh": "穿；戴",
+     "zh": "穿戴",
      "source": "cefr",
      "examples": []
     },
@@ -4107,7 +4171,7 @@
      "level": "B1",
      "phonetic": "/ˈhelmɪt/",
      "pos": "n.",
-     "zh": "安全帽；頭盔",
+     "zh": "安全帽",
      "source": "cefr",
      "examples": []
     },
@@ -4134,16 +4198,17 @@
      "level": "A2",
      "phonetic": "/dɑːk/",
      "pos": "adj.",
-     "zh": "深色的；黑暗的",
+     "zh": "深色的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "黑暗的"
     },
     {
      "term": "visit",
      "level": "A2",
      "phonetic": "/ˈvɪzɪt/",
      "pos": "v.",
-     "zh": "參訪；拜訪",
+     "zh": "參訪",
      "source": "cefr",
      "examples": []
     },
@@ -4154,14 +4219,15 @@
      "pos": "n.",
      "zh": "活動",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "事件"
     },
     {
      "term": "soon",
      "level": "A2",
      "phonetic": "/suːn/",
      "pos": "adv.",
-     "zh": "很快；不久",
+     "zh": "不久",
      "source": "cefr",
      "examples": []
     },
@@ -4172,14 +4238,15 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "find",
      "level": "A2",
      "phonetic": "/faɪnd/",
      "pos": "v.",
-     "zh": "尋找；找到",
+     "zh": "尋找",
      "source": "cefr",
      "examples": []
     }
@@ -4439,7 +4506,7 @@
    "vocab": [
     {
      "term": "move",
-     "zh": "活動。",
+     "zh": "移動",
      "examples": [
       {
        "en": "I visited my uncle yesterday.",
@@ -4462,11 +4529,12 @@
        "zh": "他做給我看坐輪椅可以移動得多快。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "搬家"
     },
     {
      "term": "can",
-     "zh": "可以，能夠。",
+     "zh": "可以，能夠",
      "examples": [
       {
        "en": "He must be a good driver.",
@@ -4481,11 +4549,12 @@
        "zh": "有人說好駕駛也很會操作輪椅。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "罐頭"
     },
     {
      "term": "race car",
-     "zh": "比賽的車。",
+     "zh": "賽車",
      "examples": [
       {
        "en": "He likes cars.",
@@ -4500,7 +4569,7 @@
     },
     {
      "term": "mountain road",
-     "zh": "山路。",
+     "zh": "山路",
      "examples": [
       {
        "en": "Has he tried it on a mountain road?",
@@ -4569,16 +4638,18 @@
      "pos": "v.",
      "zh": "跨越；穿越",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "十字架"
     },
     {
      "term": "line",
      "level": "B1",
      "phonetic": "/laɪn/",
      "pos": "n.",
-     "zh": "線；道路標線",
+     "zh": "道路標線",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "隊伍"
     },
     {
      "term": "driver",
@@ -4641,7 +4712,8 @@
      "pos": "n.",
      "zh": "規則",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "統治"
     },
     {
      "term": "safe",
@@ -4650,7 +4722,8 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "safety",
@@ -4666,9 +4739,10 @@
      "level": "A2",
      "phonetic": "/ɡoʊ daʊn/",
      "pos": "phr. v.",
-     "zh": "往下走；沿著……下去",
+     "zh": "沿著……下去；往下走",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "下降"
     },
     {
      "term": "road rule",
@@ -4919,7 +4993,7 @@
    "vocab": [
     {
      "term": "dirty",
-     "zh": "髒的。",
+     "zh": "髒的",
      "examples": [
       {
        "en": "Your car is dirty!",
@@ -4942,7 +5016,7 @@
     },
     {
      "term": "wash",
-     "zh": "洗。",
+     "zh": "洗",
      "examples": [
       {
        "en": "Do you usually wash the car yourself?",
@@ -4957,7 +5031,7 @@
     },
     {
      "term": "machine",
-     "zh": "機器。",
+     "zh": "機器",
      "examples": [
       {
        "en": "I love car wash machines!",
@@ -4972,7 +5046,7 @@
     },
     {
      "term": "for free",
-     "zh": "免費的。",
+     "zh": "免費",
      "examples": [
       {
        "en": "I prefer to have a person do the job.",
@@ -5009,7 +5083,8 @@
      "pos": "adj.",
      "zh": "受傷的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "（使）疼痛"
     },
     {
      "term": "car wash",
@@ -5025,9 +5100,10 @@
      "level": "A2",
      "phonetic": "/ruːf/",
      "pos": "n.",
-     "zh": "車頂；屋頂",
+     "zh": "車頂",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "屋頂"
     },
     {
      "term": "AI",
@@ -5043,7 +5119,7 @@
      "level": "A2",
      "phonetic": "/wɪˈðaʊt/",
      "pos": "prep.",
-     "zh": "沒有；不用",
+     "zh": "不用；沒有",
      "source": "cefr",
      "examples": []
     },
@@ -5054,7 +5130,8 @@
      "pos": "v.",
      "zh": "付款",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "薪水"
     },
     {
      "term": "worker",
@@ -5081,7 +5158,8 @@
      "pos": "v.",
      "zh": "離開",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "留下"
     },
     {
      "term": "all day and night",
@@ -5445,7 +5523,7 @@
    "vocab": [
     {
      "term": "run",
-     "zh": "跑。",
+     "zh": "行駛",
      "examples": [
       {
        "en": "Taking the train is my favorite way to travel!",
@@ -5460,11 +5538,12 @@
        "zh": "火車就是一直往前跑。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "跑步"
     },
     {
      "term": "bridge",
-     "zh": "橋梁。",
+     "zh": "橋梁",
      "examples": [
       {
        "en": "Yeah, and you get to enjoy the countryside as the train goes over bridges and through tunnels.",
@@ -5475,7 +5554,7 @@
     },
     {
      "term": "ticket",
-     "zh": "車票。",
+     "zh": "車票",
      "examples": [
       {
        "en": "Is that why you often get a window seat?",
@@ -5486,11 +5565,12 @@
        "zh": "對，我都很早訂票，這樣才能選擇。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "罰單"
     },
     {
      "term": "fix",
-     "zh": "修理。",
+     "zh": "修理",
      "examples": [
       {
        "en": "We should try the new mountain railway after they fix the rails.",
@@ -5501,7 +5581,8 @@
        "zh": "好主意"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "固定"
     },
     {
      "term": "railway",
@@ -5546,7 +5627,8 @@
      "pos": "n.",
      "zh": "雲",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "雲端"
     },
     {
      "term": "cloud forest",
@@ -5564,7 +5646,8 @@
      "pos": "adj.",
      "zh": "很酷的；有趣的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "涼爽的"
     },
     {
      "term": "typhoon",
@@ -5618,16 +5701,18 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "careful",
      "level": "A2",
      "phonetic": "/ˈkerfəl/",
      "pos": "adj.",
-     "zh": "謹慎的；重視的",
+     "zh": "重視的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "小心謹慎的"
     },
     {
      "term": "environment",
@@ -5690,7 +5775,8 @@
      "pos": "n.",
      "zh": "郵票",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "蓋章"
     },
     {
      "term": "train car",
@@ -5706,16 +5792,17 @@
      "level": "B1",
      "phonetic": "/əˈwɔːrd/",
      "pos": "n.",
-     "zh": "獎項；大獎",
+     "zh": "獎項",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "授予"
     },
     {
      "term": "all over",
      "level": "B1",
      "phonetic": "/ɔːl ˈoʊvər/",
      "pos": "prep. phr.",
-     "zh": "遍及；到處",
+     "zh": "到處；遍及",
      "source": "cefr",
      "examples": []
     },
@@ -5983,7 +6070,7 @@
    "vocab": [
     {
      "term": "look like",
-     "zh": "看起來像。",
+     "zh": "看起來像",
      "examples": [
       {
        "en": "Do you have any sisters, Jane?",
@@ -6006,7 +6093,7 @@
     },
     {
      "term": "mistake",
-     "zh": "錯誤。",
+     "zh": "錯誤",
      "examples": [
       {
        "en": "Our elementary school teachers often made mistakes.",
@@ -6021,7 +6108,7 @@
     },
     {
      "term": "name",
-     "zh": "姓名。",
+     "zh": "姓名",
      "examples": [
       {
        "en": "Did you answer when they called you by her name?",
@@ -6036,7 +6123,7 @@
     },
     {
      "term": "both",
-     "zh": "兩者都是。",
+     "zh": "兩者都是",
      "examples": [
       {
        "en": "Did your mom dress you both in the same clothes?",
@@ -6056,7 +6143,8 @@
      "pos": "v.",
      "zh": "收養",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "採用"
     },
     {
      "term": "be adopted",
@@ -6074,7 +6162,8 @@
      "pos": "v.",
      "zh": "意思是",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "刻薄的"
     },
     {
      "term": "different",
@@ -6126,18 +6215,20 @@
      "level": "B1",
      "phonetic": "/kætʃ/",
      "pos": "n.",
-     "zh": "發現（此處與接球雙關）",
+     "zh": "發現",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "接球"
     },
     {
      "term": "learn",
      "level": "A2",
      "phonetic": "/lɜːrn/",
      "pos": "v.",
-     "zh": "得知；學到",
+     "zh": "得知",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "學習"
     },
     {
      "term": "talk with",
@@ -6191,7 +6282,8 @@
      "pos": "n. phr.",
      "zh": "很棒的發現",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "很棒的接球"
     },
     {
      "term": "play volleyball",
@@ -6207,7 +6299,7 @@
      "level": "A2",
      "phonetic": "/ʃɜːrt/",
      "pos": "n.",
-     "zh": "上衣；球衣",
+     "zh": "球衣；上衣",
      "source": "cefr",
      "examples": []
     }
@@ -6481,7 +6573,7 @@
    "vocab": [
     {
      "term": "get on",
-     "zh": "上車。",
+     "zh": "上車",
      "examples": [
       {
        "en": "What happened? Why are you so late?",
@@ -6500,7 +6592,7 @@
     },
     {
      "term": "driver",
-     "zh": "司機。",
+     "zh": "司機",
      "examples": [
       {
        "en": "I told the driver that I had to get off,",
@@ -6511,11 +6603,12 @@
        "zh": "但是他一直開！"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "驅動程式"
     },
     {
      "term": "road",
-     "zh": "道路。",
+     "zh": "道路",
      "examples": [
       {
        "en": "Why didn’t he stop?",
@@ -6534,7 +6627,7 @@
     },
     {
      "term": "fast",
-     "zh": "快速的。",
+     "zh": "快速地",
      "examples": [
       {
        "en": "Anyway, after I got off, I came here as fast as I could.",
@@ -6552,7 +6645,7 @@
      "level": "A2",
      "phonetic": "/kɪd/",
      "pos": "n.",
-     "zh": "小孩；學生",
+     "zh": "學生；小孩",
      "source": "cefr",
      "examples": []
     },
@@ -6563,7 +6656,8 @@
      "pos": "adj.",
      "zh": "結束的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "（食物）熟的"
     },
     {
      "term": "hit",
@@ -6572,14 +6666,15 @@
      "pos": "v.",
      "zh": "撞上",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "打；擊"
     },
     {
      "term": "wrong",
      "level": "A2",
      "phonetic": "/rɔːŋ/",
      "pos": "adj.",
-     "zh": "錯誤的；不對的",
+     "zh": "錯誤的",
      "source": "cefr",
      "examples": []
     },
@@ -6588,9 +6683,10 @@
      "level": "A2",
      "phonetic": "/saɪd/",
      "pos": "n.",
-     "zh": "一側；邊",
+     "zh": "一側",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "方面"
     },
     {
      "term": "streetlight",
@@ -6606,9 +6702,10 @@
      "level": "A2",
      "phonetic": "/fɔːl/",
      "pos": "v.",
-     "zh": "倒下；掉落",
+     "zh": "倒下",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "秋天"
     },
     {
      "term": "wheel",
@@ -6617,16 +6714,18 @@
      "pos": "n.",
      "zh": "車輪",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "方向盤"
     },
     {
      "term": "mirror",
      "level": "A2",
      "phonetic": "/ˈmɪrər/",
      "pos": "n.",
-     "zh": "後視鏡；鏡子",
+     "zh": "後視鏡",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "鏡子"
     },
     {
      "term": "fall off",
@@ -6660,9 +6759,10 @@
      "level": "A2",
      "phonetic": "/sɪk/",
      "pos": "adj.",
-     "zh": "生病的；不舒服的",
+     "zh": "生病的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "想吐的"
     },
     {
      "term": "red light",
@@ -6678,9 +6778,10 @@
      "level": "A2",
      "phonetic": "/tɜːrn ɔːf/",
      "pos": "phr. v.",
-     "zh": "熄火；關掉",
+     "zh": "熄火",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "關掉"
     },
     {
      "term": "engine",
@@ -6698,7 +6799,8 @@
      "pos": "v.",
      "zh": "帶領",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "鉛"
     },
     {
      "term": "raise",
@@ -6707,7 +6809,8 @@
      "pos": "v.",
      "zh": "舉起",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "撫養；養育"
     },
     {
      "term": "safe",
@@ -6716,7 +6819,8 @@
      "pos": "adj.",
      "zh": "安全的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保險箱"
     },
     {
      "term": "emergency",
@@ -6741,18 +6845,20 @@
      "level": "B1",
      "phonetic": "/teɪk ker ʌv/",
      "pos": "phr. v.",
-     "zh": "照顧；處理",
+     "zh": "照顧",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "處理"
     },
     {
      "term": "hurt",
      "level": "A2",
      "phonetic": "/hɜːrt/",
      "pos": "v.",
-     "zh": "使受傷；受傷",
+     "zh": "受傷",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "疼痛"
     },
     {
      "term": "everyone",
@@ -7003,7 +7109,7 @@
    "vocab": [
     {
      "term": "steak",
-     "zh": "牛排。",
+     "zh": "牛排",
      "examples": [
       {
        "en": "I’m having a barbecue this weekend.",
@@ -7022,7 +7128,7 @@
     },
     {
      "term": "helper",
-     "zh": "助手。",
+     "zh": "助手",
      "examples": [
       {
        "en": "Do you need a helper?",
@@ -7041,7 +7147,7 @@
     },
     {
      "term": "food",
-     "zh": "食物。",
+     "zh": "食物",
      "examples": [
       {
        "en": "And burgers. I make amazing burgers!",
@@ -7056,7 +7162,7 @@
     },
     {
      "term": "enjoy",
-     "zh": "享受。",
+     "zh": "享受",
      "examples": [
       {
        "en": "But everyone loves my burgers!",
@@ -7091,7 +7197,7 @@
      "level": "A2",
      "phonetic": "/ˈkʊkɪŋ/",
      "pos": "n.",
-     "zh": "烹飪；煮食物",
+     "zh": "烹飪",
      "source": "cefr",
      "examples": []
     },
@@ -7100,9 +7206,10 @@
      "level": "A2",
      "phonetic": "/ˈfaɪər/",
      "pos": "n.",
-     "zh": "火；火焰",
+     "zh": "火",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "火災"
     },
     {
      "term": "stadium",
@@ -7136,7 +7243,7 @@
      "level": "A2",
      "phonetic": "/traɪ/",
      "pos": "v.",
-     "zh": "嘗試；試著做",
+     "zh": "嘗試",
      "source": "cefr",
      "examples": []
     },
@@ -7192,7 +7299,8 @@
      "pos": "n.",
      "zh": "規則",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "統治"
     },
     {
      "term": "everyone",
@@ -7208,9 +7316,10 @@
      "level": "B1",
      "phonetic": "/dʒʌdʒ/",
      "pos": "n.",
-     "zh": "裁判；評審",
+     "zh": "裁判",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "法官"
     },
     {
      "term": "carefully",
@@ -7506,7 +7615,7 @@
    "vocab": [
     {
      "term": "hide",
-     "zh": "躲藏。",
+     "zh": "躲藏",
      "examples": [
       {
        "en": "Hey, do you see what I see?",
@@ -7525,11 +7634,12 @@
        "zh": "對啊，牠躲在那棵樹上。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "隱藏"
     },
     {
      "term": "small",
-     "zh": "小的。",
+     "zh": "小的",
      "examples": [
       {
        "en": "And it’s so small!",
@@ -7544,7 +7654,7 @@
     },
     {
      "term": "hunt",
-     "zh": "獵捕。",
+     "zh": "獵捕",
      "examples": [
       {
        "en": "Wait, I think it caught something!",
@@ -7559,11 +7669,12 @@
        "zh": "沒錯，這隻鳥會獵捕昆蟲跟蜥蜴。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "尋找"
     },
     {
      "term": "lay egg",
-     "zh": "生蛋。",
+     "zh": "生蛋",
      "examples": [
       {
        "en": "Can we find its nest nearby?",
@@ -7581,7 +7692,7 @@
      "level": "B2",
      "phonetic": "/ˈsoʊlər/",
      "pos": "adj.",
-     "zh": "太陽能的；太陽的",
+     "zh": "太陽能的",
      "source": "cefr",
      "examples": []
     },
@@ -7590,7 +7701,7 @@
      "level": "B2",
      "phonetic": "/ˈsoʊlər fɑːrm/",
      "pos": "n.",
-     "zh": "太陽能農場；太陽能電廠",
+     "zh": "太陽能電廠",
      "source": "cefr",
      "examples": []
     },
@@ -7608,7 +7719,7 @@
      "level": "B2",
      "phonetic": "/ˈpænl/",
      "pos": "n.",
-     "zh": "面板；板",
+     "zh": "板",
      "source": "cefr",
      "examples": []
     },
@@ -7617,9 +7728,10 @@
      "level": "A2",
      "phonetic": "/kætʃ/",
      "pos": "v.",
-     "zh": "吸收；捕捉",
+     "zh": "吸收",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "捕捉"
     },
     {
      "term": "sunlight",
@@ -7662,7 +7774,7 @@
      "level": "B1",
      "phonetic": "/ˈtʌnl/",
      "pos": "n.",
-     "zh": "地道；隧道",
+     "zh": "地洞；地道",
      "source": "cefr",
      "examples": []
     },
@@ -7671,18 +7783,20 @@
      "level": "A2",
      "phonetic": "/ɡraʊnd/",
      "pos": "n.",
-     "zh": "地面；地下",
+     "zh": "地下",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "地面"
     },
     {
      "term": "away",
      "level": "A2",
      "phonetic": "/əˈweɪ/",
      "pos": "adv.",
-     "zh": "相距；遠離",
+     "zh": "相距",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "離開；遠離"
     },
     {
      "term": "kilometer",
@@ -7709,7 +7823,8 @@
      "pos": "n.",
      "zh": "土地",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "著陸；降落"
     },
     {
      "term": "flat",
@@ -7718,7 +7833,8 @@
      "pos": "adj.",
      "zh": "平坦的",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "公寓"
     },
     {
      "term": "stay",
@@ -7743,9 +7859,10 @@
      "level": "A2",
      "phonetic": "/bʌɡ/",
      "pos": "n.",
-     "zh": "昆蟲；小蟲",
+     "zh": "昆蟲",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "程式錯誤"
     },
     {
      "term": "soon",
@@ -7761,9 +7878,10 @@
      "level": "B1",
      "phonetic": "/baɪ ðəmˈselvz/",
      "pos": "phr.",
-     "zh": "靠自己；自行",
+     "zh": "靠自己",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "獨自"
     }
    ],
    "vocabReview": "這四個單字你記住了嗎？ 躲藏 小的 獵捕 生蛋",
@@ -8083,7 +8201,7 @@
    "vocab": [
     {
      "term": "turn into",
-     "zh": "改變成。",
+     "zh": "變成",
      "examples": [
       {
        "en": "Ugh! What's that smell?",
@@ -8102,7 +8220,7 @@
     },
     {
      "term": "paper",
-     "zh": "紙張。",
+     "zh": "紙張",
      "examples": [
       {
        "en": "What? Like perfume?",
@@ -8117,11 +8235,12 @@
        "zh": "不，比如說紙。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "報紙"
     },
     {
      "term": "way",
-     "zh": "方式。",
+     "zh": "方式；方法",
      "examples": [
       {
        "en": "They can make paper out of food waste?!",
@@ -8132,11 +8251,12 @@
        "zh": "可以，科學家經常用驚人的辦法做出新東西。"
       }
      ],
-     "source": "icrt"
+     "source": "icrt",
+     "zh2": "路；道路"
     },
     {
      "term": "do",
-     "zh": "做。",
+     "zh": "做",
      "examples": [
       {
        "en": "Good! I have a mountain of old clothes.",
@@ -8172,16 +8292,17 @@
      "level": "A2",
      "phonetic": "/smel/",
      "pos": "v.",
-     "zh": "聞到；有氣味",
+     "zh": "聞到",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "聞起來；有氣味"
     },
     {
      "term": "yuck",
      "level": "B2",
      "phonetic": "/jʌk/",
      "pos": "interj.",
-     "zh": "噁心！",
+     "zh": "噁心",
      "source": "cefr",
      "examples": []
     },
@@ -8190,9 +8311,10 @@
      "level": "A2",
      "phonetic": "/θɪŋk əˈbaʊt/",
      "pos": "phr. v.",
-     "zh": "思考；想到",
+     "zh": "思考",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "考慮"
     },
     {
      "term": "lucky",
@@ -8210,7 +8332,8 @@
      "pos": "n.",
      "zh": "公司",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "陪伴"
     },
     {
      "term": "environment",
@@ -8244,9 +8367,10 @@
      "level": "A2",
      "phonetic": "/kiːp/",
      "pos": "v.",
-     "zh": "繼續；保持",
+     "zh": "繼續",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "保持；保留"
     },
     {
      "term": "kind",
@@ -8255,16 +8379,18 @@
      "pos": "n.",
      "zh": "種類",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "善良的"
     },
     {
      "term": "work with",
      "level": "B1",
      "phonetic": "/wɜːrk wɪð/",
      "pos": "phr. v.",
-     "zh": "與……合作；處理",
+     "zh": "處理",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "與……合作"
     },
     {
      "term": "food trash",
@@ -8289,9 +8415,10 @@
      "level": "A2",
      "phonetic": "/ɡroʊ/",
      "pos": "v.",
-     "zh": "生長；種植",
+     "zh": "生長",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "種植"
     },
     {
      "term": "take",
@@ -8300,7 +8427,8 @@
      "pos": "v.",
      "zh": "花費（時間）",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "拿；取"
     },
     {
      "term": "buyer",
@@ -8336,7 +8464,8 @@
      "pos": "n.",
      "zh": "植物",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "種植"
     },
     {
      "term": "waste",
@@ -8345,7 +8474,8 @@
      "pos": "n.",
      "zh": "廢棄物",
      "source": "cefr",
-     "examples": []
+     "examples": [],
+     "zh2": "浪費"
     },
     {
      "term": "be made from",
