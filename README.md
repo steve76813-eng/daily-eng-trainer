@@ -16,8 +16,8 @@ https://www.icrt.com.tw/news_lunchbox.php?&mlevel1=7&mlevel2=96
 抓取器只接受完整文章（段落、逐句、單字例句、測驗、原音齊全），會補抓缺漏或不完整的平日文章，重跑不會重複寫入。
 
 ## 自動更新
-GitHub Actions（`.github/workflows/update-and-deploy.yml`）在週一至週五台灣時間早上約 08:08
-（00:08 UTC）抓取新文章、提交資料變更並部署 GitHub Pages；push 到 main 也會部署。
+Muse 排程在週一至週五台灣時間早上約 08:23 抓取 ICRT 新文章，
+有變更時把 `data/articles.json` 同步到此 repo，GitHub Pages 隨即重新部署。
 也可以在 Actions 頁面手動執行 workflow_dispatch。
 
 ## 本機預覽
