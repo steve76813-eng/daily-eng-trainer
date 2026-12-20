@@ -217,9 +217,10 @@ function drawerHtml(a) {
     </div>`;
   }).join("");
   return `
-    <button class="vocab-tab" id="vocabTab" aria-haspopup="true">單字 ${(a.vocab || []).length}</button>
+    <button class="vocab-tab" id="vocabTab" aria-haspopup="dialog" aria-expanded="false" aria-controls="vocabDrawer">單字 ${(a.vocab || []).length}</button>
     <div class="drawer-backdrop" id="drawerBackdrop"></div>
-    <aside class="drawer" id="vocabDrawer" aria-label="本篇單字">
+    <aside class="drawer" id="vocabDrawer" role="dialog" aria-modal="true" aria-label="本篇單字">
+      <div class="drawer-handle" aria-hidden="true"></div>
       <div class="drawer-head"><span>本篇單字</span>
         <button class="drawer-close" id="drawerClose" aria-label="關閉單字表">✕</button></div>
       <div class="drawer-body">${items}</div>
@@ -276,6 +277,8 @@ if (typeof document !== "undefined") {
     const setDrawer = open => {
       drawer.classList.toggle("open", open);
       backdrop.classList.toggle("open", open);
+      $("#vocabTab").setAttribute("aria-expanded", String(open));
+      document.body.style.overflow = open ? "hidden" : "";
     };
     $("#vocabTab").addEventListener("click", () => setDrawer(true));
     $("#drawerClose").addEventListener("click", () => setDrawer(false));
