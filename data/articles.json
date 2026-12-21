@@ -2,6 +2,532 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-21",
+   "titleEn": "A Three-Year-Old Goes Shopping",
+   "titleZh": "三歲小傢伙去購物",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-21&e_date=2026-12-21&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-21&e_date=2026-12-21&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "A three-year-old in Taichung likes to go shopping. She walks with her family in a shopping mall. Sometimes she sits in her stroller. People see her. Then they stop! They are surprised. This three-year-old is a white goose!",
+     "zh": "台中有一個三歲的小傢伙喜歡去購物。她和家人一起在購物中心裡走路。有時候她坐在她的嬰兒推車裡。人們看見她。然後他們停了下來！他們很驚訝。這個三歲的小傢伙是一隻白色的鵝！"
+    },
+    {
+     "en": "This goose is a family pet. People in the family dress her. Then they go out with her. She wears colorful shoes on her wide feet. The shoes were made for her. She wears a bib around her neck. It has her name on it! She wears a diaper, too. It is not a baby diaper. It is a pretty diaper for pet geese, ducks, and chickens!",
+     "zh": "人們在台中購物中心看見一個三歲的小東西，感到很驚訝，因為她是寵物鵝！她被主人全家打扮得漂漂亮亮，有彩色的鞋子、圍兜兜，還有專用尿布。真是太可愛了！"
+    },
+    {
+     "en": "The goose talks with her family. When she is hungry, she tells them. When she is thirsty, she tells them. And when they tell her to wait, she waits. She is a very smart goose!",
+     "zh": "這隻鵝並且非常聰明！她餓了或渴了都會用叫聲讓主人知道，也會乖乖在旁邊等待。"
+    },
+    {
+     "en": "The family got the goose when she was a chick. They love her very much. They have an online page for her. Many people watch her videos!",
+     "zh": "主人從這隻鵝還是小寶寶的時候就開始養牠，所以他們非常愛她，甚至幫她開了一個粉專，影片點閱率很高！你有在路上遇見過漂亮的鵝嗎？"
+    },
+    {
+     "en": "Have you seen a pretty goose like this one?",
+     "zh": "你看過像這樣可愛的鵝嗎？"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A three-year-old in Taichung likes to go shopping.",
+     "zh": "台中有一個三歲的小傢伙喜歡去購物。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "She walks with her family in a shopping mall.",
+     "zh": "她和家人一起在購物中心裡走路。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Sometimes she sits in her stroller.",
+     "zh": "有時候她坐在她的嬰兒推車裡。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "People see her.",
+     "zh": "人們看見她。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Then they stop!",
+     "zh": "然後他們停了下來！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "They are surprised.",
+     "zh": "他們很驚訝。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "This three-year-old is a white goose!",
+     "zh": "這個三歲的小傢伙是一隻白色的鵝！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "This goose is a family pet.",
+     "zh": "這隻鵝是家裡的寵物。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "People in the family dress her.",
+     "zh": "家人會幫她穿衣服打扮。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "Then they go out with her.",
+     "zh": "然後他們帶她一起出門。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "She wears colorful shoes on her wide feet.",
+     "zh": "她寬寬的腳上穿著色彩鮮豔的鞋子。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "The shoes were made for her.",
+     "zh": "這些鞋子是為她做的。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "She wears a bib around her neck.",
+     "zh": "她脖子上圍著一條圍兜。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It has her name on it!",
+     "zh": "上面有她的名字！",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "She wears a diaper, too.",
+     "zh": "她也穿著尿布。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It is not a baby diaper.",
+     "zh": "那不是嬰兒的尿布。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It is a pretty diaper for pet geese, ducks, and chickens!",
+     "zh": "那是給寵物鵝、鴨子和雞穿的可愛尿布！",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "The goose talks with her family.",
+     "zh": "這隻鵝會和家人說話。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "When she is hungry, she tells them.",
+     "zh": "她肚子餓的時候，會告訴他們。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "When she is thirsty, she tells them.",
+     "zh": "她口渴的時候，會告訴他們。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "And when they tell her to wait, she waits.",
+     "zh": "當他們叫她等一下，她就會等。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "She is a very smart goose!",
+     "zh": "她是一隻非常聰明的鵝！",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "The family got the goose when she was a chick.",
+     "zh": "這家人從她還是幼鳥的時候就養著她。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "They love her very much.",
+     "zh": "他們非常愛她。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "They have an online page for her.",
+     "zh": "他們為她開了一個網路專頁。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Many people watch her videos!",
+     "zh": "很多人看她的影片！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Have you seen a pretty goose like this one?",
+     "zh": "你看過像這樣可愛的鵝嗎？",
+     "para": 4,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "一隻三歲的鵝穿戴整齊，陪主人一家去逛街。",
+   "vocab": [
+    {
+     "term": "chicken",
+     "zh": "雞",
+     "examples": [
+      {
+       "en": "I'm thinking of keeping a chicken as a house pet.",
+       "zh": "我在想養隻雞當家裡的寵物。"
+      },
+      {
+       "en": "Chickens belong on the dinner table,",
+       "zh": "雞屬於飯桌， not in the living room! 而不是客廳！"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "懦弱的"
+    },
+    {
+     "term": "smart",
+     "zh": "聰明的",
+     "examples": [
+      {
+       "en": "But did you know chickens are smart?",
+       "zh": "但是你可知道雞很聰明？"
+      },
+      {
+       "en": "Why do I need my dinner to be smart?",
+       "zh": "為什麼我需要晚飯很聰明？"
+      },
+      {
+       "en": "It could be your friend before it becomes your dinner!",
+       "zh": "牠變成你的晚飯之前可以先做你的朋友！"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "時髦的"
+    },
+    {
+     "term": "wear",
+     "zh": "穿",
+     "examples": [
+      {
+       "en": "It will poop all around!",
+       "zh": "牠會到處排泄！ You can’t train it! 你沒辦法訓練牠！"
+      },
+      {
+       "en": "I’ll make it wear a diaper.",
+       "zh": "我會讓牠穿尿布。"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "戴"
+    },
+    {
+     "term": "hungry",
+     "zh": "飢餓的",
+     "examples": [
+      {
+       "en": "And what happens when YOU get hungry?",
+       "zh": "那你肚子餓的時候會怎麼辦？"
+      },
+      {
+       "en": "I’ll eat your pet fish!",
+       "zh": "我就吃你養的寵物魚！雞究竟能不能當寵物？ chicken雞 smart聰明的 wear穿 hungry飢餓的"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "渴望的"
+    },
+    {
+     "term": "three-year-old",
+     "level": "B1",
+     "phonetic": "/ˌθriː jɪr ˈoʊld/",
+     "pos": "n.",
+     "zh": "三歲的小孩",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "shopping",
+     "level": "A2",
+     "phonetic": "/ˈʃɑːpɪŋ/",
+     "pos": "n.",
+     "zh": "購物",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "shopping mall",
+     "level": "B1",
+     "phonetic": "/ˈʃɑːpɪŋ mɔːl/",
+     "pos": "n.",
+     "zh": "購物中心",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "stroller",
+     "level": "B2",
+     "phonetic": "/ˈstroʊlər/",
+     "pos": "n.",
+     "zh": "嬰兒推車",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "sometimes",
+     "level": "A2",
+     "phonetic": "/ˈsʌmtaɪmz/",
+     "pos": "adv.",
+     "zh": "有時候",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "surprised",
+     "level": "A2",
+     "phonetic": "/sərˈpraɪzd/",
+     "pos": "adj.",
+     "zh": "驚訝的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "goose",
+     "level": "B2",
+     "phonetic": "/ɡuːs/",
+     "pos": "n.",
+     "zh": "鵝",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "pet",
+     "level": "A2",
+     "phonetic": "/pet/",
+     "pos": "n.",
+     "zh": "寵物",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "撫摸"
+    },
+    {
+     "term": "dress",
+     "level": "A2",
+     "phonetic": "/dres/",
+     "pos": "v.",
+     "zh": "幫……穿衣服",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "洋裝"
+    },
+    {
+     "term": "colorful",
+     "level": "B1",
+     "phonetic": "/ˈkʌlərfl/",
+     "pos": "adj.",
+     "zh": "色彩鮮豔的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "wide",
+     "level": "A2",
+     "phonetic": "/waɪd/",
+     "pos": "adj.",
+     "zh": "寬的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "廣泛的"
+    },
+    {
+     "term": "neck",
+     "level": "A2",
+     "phonetic": "/nek/",
+     "pos": "n.",
+     "zh": "脖子",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "bib",
+     "level": "B2",
+     "phonetic": "/bɪb/",
+     "pos": "n.",
+     "zh": "圍兜",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "diaper",
+     "level": "B2",
+     "phonetic": "/ˈdaɪpər/",
+     "pos": "n.",
+     "zh": "尿布",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "pretty",
+     "level": "A2",
+     "phonetic": "/ˈprɪti/",
+     "pos": "adj.",
+     "zh": "可愛的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "相當地"
+    },
+    {
+     "term": "duck",
+     "level": "A2",
+     "phonetic": "/dʌk/",
+     "pos": "n.",
+     "zh": "鴨子",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "躲避"
+    },
+    {
+     "term": "thirsty",
+     "level": "A2",
+     "phonetic": "/ˈθɜːrsti/",
+     "pos": "adj.",
+     "zh": "口渴的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "wait",
+     "level": "A2",
+     "phonetic": "/weɪt/",
+     "pos": "v.",
+     "zh": "等待",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "chick",
+     "level": "B2",
+     "phonetic": "/tʃɪk/",
+     "pos": "n.",
+     "zh": "幼鳥",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "小雞"
+    },
+    {
+     "term": "online",
+     "level": "A2",
+     "phonetic": "/ˌɑːnˈlaɪn/",
+     "pos": "adj.",
+     "zh": "網路的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "page",
+     "level": "A2",
+     "phonetic": "/peɪdʒ/",
+     "pos": "n.",
+     "zh": "專頁",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "書頁"
+    },
+    {
+     "term": "video",
+     "level": "A2",
+     "phonetic": "/ˈvɪdioʊ/",
+     "pos": "n.",
+     "zh": "影片",
+     "source": "cefr",
+     "examples": []
+    }
+   ],
+   "vocabReview": null,
+   "quiz": [
+    {
+     "question": "What does the three-year-old like to do?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Eat candy"
+      },
+      {
+       "key": "b",
+       "text": "Swim in a lake"
+      },
+      {
+       "key": "c",
+       "text": "Go shopping"
+      }
+     ],
+     "answerKey": "c"
+    },
+    {
+     "question": "What does the goose wear before she goes out?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Pants"
+      },
+      {
+       "key": "b",
+       "text": "Shoes"
+      },
+      {
+       "key": "c",
+       "text": "A dress"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "What is on the goose's bib?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Her name"
+      },
+      {
+       "key": "b",
+       "text": "Her neck"
+      },
+      {
+       "key": "c",
+       "text": "Her online page name"
+      }
+     ],
+     "answerKey": "a"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "titleEn": "Seeing Creatures on a Train",
    "titleZh": "在火車上看見小生物",
