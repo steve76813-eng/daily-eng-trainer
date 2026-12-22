@@ -2,6 +2,571 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-22",
+   "titleEn": "Paddling to Reach Beach Trash in Penghu",
+   "titleZh": "划皮艇前往澎湖海灘清理垃圾",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-22&e_date=2026-12-22&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-22&e_date=2026-12-22&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "Taiwan has many small islands. One group of islands is the Penghu Islands. Its beaches are pretty.",
+     "zh": "台灣有許多小島。其中一組島嶼是澎湖群島。澎湖的海灘很美。"
+    },
+    {
+     "en": "But the ocean around Penghu has a lot of trash. It comes from other places. The wind and waves push it to the beaches.",
+     "zh": "但澎湖周圍的海洋裡有很多垃圾。這些垃圾來自其他地方。風和海浪把垃圾推到海灘上。"
+    },
+    {
+     "en": "People want to clean up these beaches. But some are hard to reach. Big boats cannot go where the trash is.",
+     "zh": "你知道澎湖嗎？澎湖的海灘很美，但是海風跟浪潮帶來不少垃圾。人們想幫忙清理，可是有些地方船開不進去。他們想到了一個聰明的辦法。"
+    },
+    {
+     "en": "For three days, fifteen people picked up this trash. They used kayaks! These are long, small boats. Kayaks can reach places that bigger boats cannot.",
+     "zh": "十五個人花了三天撿這些垃圾。他們使用了皮艇！皮艇是一種長長的小船。皮艇能抵達大船無法抵達的地方。"
+    },
+    {
+     "en": "One or two people sat inside each kayak. They used long paddles that paddle on both sides. The people paddled on the left. Then they paddled on the right. Whew!",
+     "zh": "答案是皮艇，一種小船。十五個人分別乘坐皮艇，用長長的槳划船前進，划到大船進不去的角落撿垃圾。"
+    },
+    {
+     "en": "The people filled bags with trash. Then they put the bags on their kayaks. They paddled to a bigger boat and put the bags on it. They picked up 257 kilograms of trash. The beaches looked good again!",
+     "zh": "他們把垃圾裝進袋子，划回大船上集中放好。他們一共撿了257公斤的垃圾，終於讓海灘恢復乾淨。除了淨灘外，每個人隨手帶走垃圾，也能保護海灘！"
+    },
+    {
+     "en": "People work hard to clean up our beaches. So when you go to the beach, please take your trash home!",
+     "zh": "人們努力清理我們的海灘。所以去海灘時，請把你的垃圾帶回家！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Taiwan has many small islands.",
+     "zh": "台灣有許多小島。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "One group of islands is the Penghu Islands.",
+     "zh": "其中一組島嶼是澎湖群島。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Its beaches are pretty.",
+     "zh": "澎湖的海灘很美。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "But the ocean around Penghu has a lot of trash.",
+     "zh": "但澎湖周圍的海洋裡有很多垃圾。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It comes from other places.",
+     "zh": "這些垃圾來自其他地方。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "The wind and waves push it to the beaches.",
+     "zh": "風和海浪把垃圾推到海灘上。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "People want to clean up these beaches.",
+     "zh": "人們想清理這些海灘。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "But some are hard to reach.",
+     "zh": "但有些海灘很難抵達。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Big boats cannot go where the trash is.",
+     "zh": "大船無法開到垃圾所在的地方。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "For three days, fifteen people picked up this trash.",
+     "zh": "十五個人花了三天撿這些垃圾。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "They used kayaks!",
+     "zh": "他們使用了皮艇！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "These are long, small boats.",
+     "zh": "皮艇是一種長長的小船。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Kayaks can reach places that bigger boats cannot.",
+     "zh": "皮艇能抵達大船無法抵達的地方。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "One or two people sat inside each kayak.",
+     "zh": "每艘皮艇裡坐著一到兩個人。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "They used long paddles that paddle on both sides.",
+     "zh": "他們使用兩側都能划水的長槳。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The people paddled on the left.",
+     "zh": "人們在左邊划槳。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Then they paddled on the right.",
+     "zh": "接著他們在右邊划槳。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Whew!",
+     "zh": "呼！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The people filled bags with trash.",
+     "zh": "人們把袋子裝滿垃圾。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "Then they put the bags on their kayaks.",
+     "zh": "接著他們把袋子放到皮艇上。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "They paddled to a bigger boat and put the bags on it.",
+     "zh": "他們划到一艘較大的船旁，並把袋子放到船上。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "They picked up 257 kilograms of trash.",
+     "zh": "他們撿了257公斤的垃圾。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "The beaches looked good again!",
+     "zh": "海灘又變得漂亮了！",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "People work hard to clean up our beaches.",
+     "zh": "人們努力清理我們的海灘。",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "So when you go to the beach, please take your trash home!",
+     "zh": "所以去海灘時，請把你的垃圾帶回家！",
+     "para": 6,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "澎湖有美麗的海灘，這群划船高手決心要維護它。",
+   "vocab": [
+    {
+     "term": "island",
+     "zh": "島嶼",
+     "examples": [
+      {
+       "en": "Look at those two little islands.",
+       "zh": "你看那兩個小島。What do you think they look like?你覺得它像什麼？"
+      },
+      {
+       "en": "A sailboat?",
+       "zh": "一艘帆船？ Certainly not a mermaid! 肯定不像美人魚！"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "boat",
+     "zh": "船",
+     "examples": [
+      {
+       "en": "Nope! They're called the Twin Candlestick Islets.",
+       "zh": "是不像，它們叫做燭台雙嶼。We’re going to"
+      },
+      {
+       "en": "take a boat there.",
+       "zh": "我們要坐船去。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "sit",
+     "zh": "坐著",
+     "examples": [
+      {
+       "en": "We? Who’s we?",
+       "zh": "我們？誰是我們？"
+      },
+      {
+       "en": "You and me.",
+       "zh": "你跟我。"
+      },
+      {
+       "en": "Whoa, not me!",
+       "zh": "我不去。"
+      },
+      {
+       "en": "Don’t worry.",
+       "zh": "別擔心。Just sit in the boat while I do the paddling.你就坐在船上，我划槳。"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "參加考試"
+    },
+    {
+     "term": "reach",
+     "zh": "抵達",
+     "examples": [
+      {
+       "en": "No no. I can’t swim.",
+       "zh": "不行，我不會游泳。"
+      },
+      {
+       "en": "Relax, we’ll reach the islands in no time.",
+       "zh": "放心，我們一下子就到了。"
+      },
+      {
+       "en": "I might reach the bottom of the ocean first!",
+       "zh": "我可能會先到海底！來跟我一起讀單字。island島嶼 boat船 sit坐著 reach抵達"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "伸手"
+    },
+    {
+     "term": "group",
+     "level": "A2",
+     "phonetic": "/ɡruːp/",
+     "pos": "n.",
+     "zh": "一群",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "團體"
+    },
+    {
+     "term": "pretty",
+     "level": "A2",
+     "phonetic": "/ˈprɪti/",
+     "pos": "adj.",
+     "zh": "美麗的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "相當地"
+    },
+    {
+     "term": "ocean",
+     "level": "A2",
+     "phonetic": "/ˈoʊʃn/",
+     "pos": "n.",
+     "zh": "海洋",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "around",
+     "level": "A2",
+     "phonetic": "/əˈraʊnd/",
+     "pos": "prep.",
+     "zh": "在……周圍",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "大約"
+    },
+    {
+     "term": "trash",
+     "level": "B1",
+     "phonetic": "/træʃ/",
+     "pos": "n.",
+     "zh": "垃圾",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "弄壞"
+    },
+    {
+     "term": "wind",
+     "level": "A2",
+     "phonetic": "/wɪnd/",
+     "pos": "n.",
+     "zh": "風",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "蜿蜒"
+    },
+    {
+     "term": "wave",
+     "level": "B1",
+     "phonetic": "/weɪv/",
+     "pos": "n.",
+     "zh": "海浪",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "揮手"
+    },
+    {
+     "term": "push",
+     "level": "A2",
+     "phonetic": "/pʊʃ/",
+     "pos": "v.",
+     "zh": "推",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "按下"
+    },
+    {
+     "term": "clean up",
+     "level": "B1",
+     "phonetic": "/kliːn ʌp/",
+     "pos": "phr. v.",
+     "zh": "清理乾淨",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "收拾整齊"
+    },
+    {
+     "term": "pick up",
+     "level": "B1",
+     "phonetic": "/pɪk ʌp/",
+     "pos": "phr. v.",
+     "zh": "撿起",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "接（人）"
+    },
+    {
+     "term": "kayak",
+     "level": "B2",
+     "phonetic": "/ˈkaɪæk/",
+     "pos": "n.",
+     "zh": "皮艇",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "paddle",
+     "level": "B2",
+     "phonetic": "/ˈpædl/",
+     "pos": "n./v.",
+     "zh": "槳",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "划槳"
+    },
+    {
+     "term": "side",
+     "level": "A2",
+     "phonetic": "/saɪd/",
+     "pos": "n.",
+     "zh": "一側",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "方面"
+    },
+    {
+     "term": "fill",
+     "level": "A2",
+     "phonetic": "/fɪl/",
+     "pos": "v.",
+     "zh": "裝滿",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "填寫"
+    },
+    {
+     "term": "kilogram",
+     "level": "A2",
+     "phonetic": "/ˈkɪləɡræm/",
+     "pos": "n.",
+     "zh": "公斤",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "look like",
+     "level": "A2",
+     "phonetic": "/lʊk laɪk/",
+     "pos": "phr. v.",
+     "zh": "看起來像",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "sailboat",
+     "level": "B2",
+     "phonetic": "/ˈseɪlboʊt/",
+     "pos": "n.",
+     "zh": "帆船",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "certainly",
+     "level": "B1",
+     "phonetic": "/ˈsɜːrtnli/",
+     "pos": "adv.",
+     "zh": "肯定地",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "當然"
+    },
+    {
+     "term": "mermaid",
+     "level": "B2",
+     "phonetic": "/ˈmɜːrmeɪd/",
+     "pos": "n.",
+     "zh": "美人魚",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "twin",
+     "level": "B1",
+     "phonetic": "/twɪn/",
+     "pos": "adj.",
+     "zh": "成對的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "雙胞胎"
+    },
+    {
+     "term": "candlestick",
+     "level": "C1",
+     "phonetic": "/ˈkændlstɪk/",
+     "pos": "n.",
+     "zh": "燭台",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "islet",
+     "level": "C1",
+     "phonetic": "/ˈaɪlət/",
+     "pos": "n.",
+     "zh": "小島",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "relax",
+     "level": "B1",
+     "phonetic": "/rɪˈlæks/",
+     "pos": "v.",
+     "zh": "放輕鬆",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "放鬆"
+    },
+    {
+     "term": "bottom",
+     "level": "B1",
+     "phonetic": "/ˈbɑːtəm/",
+     "pos": "n.",
+     "zh": "底部",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "屁股"
+    },
+    {
+     "term": "worry",
+     "level": "A2",
+     "phonetic": "/ˈwɜːri/",
+     "pos": "v.",
+     "zh": "擔心",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "煩惱"
+    }
+   ],
+   "vocabReview": null,
+   "quiz": [
+    {
+     "question": "How does trash get to Penghu's beaches?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Waves push it there"
+      },
+      {
+       "key": "b",
+       "text": "Boats leave it there"
+      },
+      {
+       "key": "c",
+       "text": "Birds carry it there"
+      }
+     ],
+     "answerKey": "a"
+    },
+    {
+     "question": "How many people picked up trash?",
+     "options": [
+      {
+       "key": "a",
+       "text": "2"
+      },
+      {
+       "key": "b",
+       "text": "15"
+      },
+      {
+       "key": "c",
+       "text": "257"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "What did the people use to go to the beaches?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Ships"
+      },
+      {
+       "key": "b",
+       "text": "Planes"
+      },
+      {
+       "key": "c",
+       "text": "Kayaks"
+      }
+     ],
+     "answerKey": "c"
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "titleEn": "A Three-Year-Old Goes Shopping",
    "titleZh": "三歲小傢伙去購物",
