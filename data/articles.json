@@ -2,6 +2,585 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-23",
+   "titleEn": "Night Sky Over a Taoyuan Mountain",
+   "titleZh": "桃園山上的夜空",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-23&e_date=2026-12-23&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-23&e_date=2026-12-23&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "The night sky over Lala Mountain is beautiful. We can see the Milky Way!",
+     "zh": "拉拉山上方的夜空很美麗。我們可以看到銀河！"
+    },
+    {
+     "en": "Lala Mountain is in Taoyuan. It is Taiwan's first Urban Night Sky Place.",
+     "zh": "拉拉山位於桃園。它是台灣第一個都市夜空勝地。"
+    },
+    {
+     "en": "These places are near a city, but we can see many stars. There are only 21 in the world. Four are in Asia.",
+     "zh": "你看過銀河嗎？桃園拉拉山上就看得到。拉拉山是台灣第一個獲得「國際暗空勝地」認證的地點，意思是它雖然靠近都市，卻看得到很多星星。全球只有21處這樣的地方！"
+    },
+    {
+     "en": "It is not easy to become an Urban Night Sky Place. Cities have many streetlights, shop signs, and buildings. Too much man-made light shines at night!",
+     "zh": "成為都市夜空勝地並不容易。城市裡有許多路燈、商店招牌和建築物。夜晚有太多人造光線在照耀！"
+    },
+    {
+     "en": "A dark night sky is good. Wild animals can rest and hunt better. We can see more stars. We can learn more about nature at night.",
+     "zh": "獲得認證可不容易，都市通常光害很嚴重，看不清楚天空。如果夜晚能保持黑暗，動物會更加自在，觀星也會更加容易。桃園決定採取行動來減少光害。"
+    },
+    {
+     "en": "To help the night sky, Taoyuan made changes to one thousand streetlights. Now no light shines up.",
+     "zh": "為了保護夜空，桃園調整了一千盞路燈。現在沒有光線往上照。"
+    },
+    {
+     "en": "And local Atayal people and companies will help keep the night sky dark. Some will give Atayal nature tours at night too.",
+     "zh": "他們調整了一千盞路燈，減少光線往天空照，並且促成當地泰雅族人和企業合作，規劃夜間的部落文化和自然導覽行程。夜空的維護需要大家齊心協力！"
+    },
+    {
+     "en": "You can help the night sky over you. Turn off the lights you do not need.",
+     "zh": "你也可以幫助你上方的夜空。關掉你不需要的燈。"
+    },
+    {
+     "en": "Maybe one night, you will see a sky full of stars!",
+     "zh": "也許某個夜晚，你會看到滿天星星的天空！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "The night sky over Lala Mountain is beautiful.",
+     "zh": "拉拉山上方的夜空很美麗。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "We can see the Milky Way!",
+     "zh": "我們可以看到銀河！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Lala Mountain is in Taoyuan.",
+     "zh": "拉拉山位於桃園。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It is Taiwan's first Urban Night Sky Place.",
+     "zh": "它是台灣第一個都市夜空勝地。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "These places are near a city, but we can see many stars.",
+     "zh": "這些地方靠近城市，但我們可以看到許多星星。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "There are only 21 in the world.",
+     "zh": "全世界只有21個這樣的地方。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Four are in Asia.",
+     "zh": "其中四個在亞洲。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "It is not easy to become an Urban Night Sky Place.",
+     "zh": "成為都市夜空勝地並不容易。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Cities have many streetlights, shop signs, and buildings.",
+     "zh": "城市裡有許多路燈、商店招牌和建築物。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Too much man-made light shines at night!",
+     "zh": "夜晚有太多人造光線在照耀！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "A dark night sky is good.",
+     "zh": "黑暗的夜空很好。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Wild animals can rest and hunt better.",
+     "zh": "野生動物可以更好地休息和狩獵。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "We can see more stars.",
+     "zh": "我們可以看到更多星星。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "We can learn more about nature at night.",
+     "zh": "我們可以更了解夜晚的大自然。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "To help the night sky, Taoyuan made changes to one thousand streetlights.",
+     "zh": "為了保護夜空，桃園調整了一千盞路燈。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "Now no light shines up.",
+     "zh": "現在沒有光線往上照。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "And local Atayal people and companies will help keep the night sky dark.",
+     "zh": "當地的泰雅族人和企業也會幫忙保持夜空黑暗。",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "Some will give Atayal nature tours at night too.",
+     "zh": "有些人也會在夜晚提供泰雅族自然導覽。",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "You can help the night sky over you.",
+     "zh": "你也可以幫助你上方的夜空。",
+     "para": 7,
+     "section": "story"
+    },
+    {
+     "en": "Turn off the lights you do not need.",
+     "zh": "關掉你不需要的燈。",
+     "para": 7,
+     "section": "story"
+    },
+    {
+     "en": "Maybe one night, you will see a sky full of stars!",
+     "zh": "也許某個夜晚，你會看到滿天星星的天空！",
+     "para": 8,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "桃園拉拉山在大家的努力之下，成為觀看星象的好地方。",
+   "vocab": [
+    {
+     "term": "Milky Way",
+     "zh": "銀河",
+     "examples": [
+      {
+       "en": "You know, I’ve never seen the Milky Way.",
+       "zh": "我從來沒有見過銀河。"
+      },
+      {
+       "en": "Never?",
+       "zh": "從來沒有？"
+      },
+      {
+       "en": "Not even once.",
+       "zh": "一次都沒有。"
+      },
+      {
+       "en": "Oh, that’s too bad.",
+       "zh": "那可不好。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "sky",
+     "zh": "天空",
+     "examples": [
+      {
+       "en": "I’ve seen it several times.",
+       "zh": "我見過好幾次。"
+      },
+      {
+       "en": "Really? Where?",
+       "zh": "真的？在哪裡？"
+      },
+      {
+       "en": "On Jade Mountain.",
+       "zh": "在玉山。The night sky was full of stars! 夜空滿滿都是星星！"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "mountain",
+     "zh": "山",
+     "examples": [
+      {
+       "en": "I’m not good at mountain climbing",
+       "zh": "我不大會爬山."
+      },
+      {
+       "en": "Maybe you can go to Yangmingshan.",
+       "zh": "也許你可以去陽明山。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "light",
+     "zh": "燈光",
+     "examples": [
+      {
+       "en": "Just find a dark spot away from the street lights.",
+       "zh": "你就找個離路燈遠的黑暗地方。"
+      },
+      {
+       "en": "How about tonight?",
+       "zh": "今晚如何？"
+      },
+      {
+       "en": "Look at the sky!",
+       "zh": "你看天空！ We'd be lucky to see the moon! 能看到月亮就不錯了！"
+      },
+      {
+       "en": "Have you ever seen the Milky Way? Milky Way",
+       "zh": "銀河 sky天空 mountain山 light燈光"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "輕的"
+    },
+    {
+     "term": "urban",
+     "level": "B2",
+     "phonetic": "/ˈɜːrbən/",
+     "pos": "adj.",
+     "zh": "都市的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "near",
+     "level": "A2",
+     "phonetic": "/nɪər/",
+     "pos": "prep.",
+     "zh": "靠近",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "即將"
+    },
+    {
+     "term": "star",
+     "level": "A2",
+     "phonetic": "/stɑːr/",
+     "pos": "n.",
+     "zh": "星星",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "明星"
+    },
+    {
+     "term": "become",
+     "level": "A2",
+     "phonetic": "/bɪˈkʌm/",
+     "pos": "v.",
+     "zh": "成為",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "變得"
+    },
+    {
+     "term": "streetlight",
+     "level": "B2",
+     "phonetic": "/ˈstriːtlaɪt/",
+     "pos": "n.",
+     "zh": "路燈",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "sign",
+     "level": "B1",
+     "phonetic": "/saɪn/",
+     "pos": "n.",
+     "zh": "招牌",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "簽名"
+    },
+    {
+     "term": "building",
+     "level": "A2",
+     "phonetic": "/ˈbɪldɪŋ/",
+     "pos": "n.",
+     "zh": "建築物",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "建造"
+    },
+    {
+     "term": "man-made",
+     "level": "B2",
+     "phonetic": "/ˌmæn ˈmeɪd/",
+     "pos": "adj.",
+     "zh": "人造的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "shine",
+     "level": "B1",
+     "phonetic": "/ʃaɪn/",
+     "pos": "v.",
+     "zh": "照耀",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "擦亮"
+    },
+    {
+     "term": "dark",
+     "level": "A2",
+     "phonetic": "/dɑːrk/",
+     "pos": "adj.",
+     "zh": "黑暗的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "深色的"
+    },
+    {
+     "term": "wild",
+     "level": "B1",
+     "phonetic": "/waɪld/",
+     "pos": "adj.",
+     "zh": "野生的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "狂野的"
+    },
+    {
+     "term": "rest",
+     "level": "A2",
+     "phonetic": "/rest/",
+     "pos": "v.",
+     "zh": "休息",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "其餘部分"
+    },
+    {
+     "term": "hunt",
+     "level": "B2",
+     "phonetic": "/hʌnt/",
+     "pos": "v.",
+     "zh": "狩獵",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "搜尋"
+    },
+    {
+     "term": "learn",
+     "level": "A2",
+     "phonetic": "/lɜːrn/",
+     "pos": "v.",
+     "zh": "了解",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "學習"
+    },
+    {
+     "term": "nature",
+     "level": "A2",
+     "phonetic": "/ˈneɪtʃər/",
+     "pos": "n.",
+     "zh": "大自然",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "本性"
+    },
+    {
+     "term": "change",
+     "level": "A2",
+     "phonetic": "/tʃeɪndʒ/",
+     "pos": "n./v.",
+     "zh": "改變",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "零錢"
+    },
+    {
+     "term": "local",
+     "level": "B1",
+     "phonetic": "/ˈloʊkl/",
+     "pos": "adj.",
+     "zh": "當地的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "當地人"
+    },
+    {
+     "term": "company",
+     "level": "A2",
+     "phonetic": "/ˈkʌmpəni/",
+     "pos": "n.",
+     "zh": "公司",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "陪伴"
+    },
+    {
+     "term": "keep",
+     "level": "A2",
+     "phonetic": "/kiːp/",
+     "pos": "v.",
+     "zh": "保持",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "保留"
+    },
+    {
+     "term": "tour",
+     "level": "B1",
+     "phonetic": "/tʊər/",
+     "pos": "n.",
+     "zh": "導覽行程",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "旅行"
+    },
+    {
+     "term": "turn off",
+     "level": "B1",
+     "phonetic": "/tɜːrn ɔːf/",
+     "pos": "phr. v.",
+     "zh": "關掉",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "使失去興趣"
+    },
+    {
+     "term": "full",
+     "level": "A2",
+     "phonetic": "/fʊl/",
+     "pos": "adj.",
+     "zh": "滿的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "吃飽的"
+    },
+    {
+     "term": "several",
+     "level": "A2",
+     "phonetic": "/ˈsevrəl/",
+     "pos": "adj.",
+     "zh": "好幾個",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "climb",
+     "level": "A2",
+     "phonetic": "/klaɪm/",
+     "pos": "v.",
+     "zh": "爬",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "攀登"
+    },
+    {
+     "term": "spot",
+     "level": "B1",
+     "phonetic": "/spɑːt/",
+     "pos": "n.",
+     "zh": "地點",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "斑點"
+    },
+    {
+     "term": "away",
+     "level": "A2",
+     "phonetic": "/əˈweɪ/",
+     "pos": "adv.",
+     "zh": "遠離",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "離開"
+    },
+    {
+     "term": "lucky",
+     "level": "A2",
+     "phonetic": "/ˈlʌki/",
+     "pos": "adj.",
+     "zh": "幸運的",
+     "source": "cefr",
+     "examples": []
+    }
+   ],
+   "vocabReview": null,
+   "quiz": [
+    {
+     "question": "What is the name of the mountain?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Lala Mountain 拉拉山"
+      },
+      {
+       "key": "b",
+       "text": "Li Wu Mountain 立霧主山"
+      },
+      {
+       "key": "c",
+       "text": "Shimen Mountain 石門山"
+      }
+     ],
+     "answerKey": "a"
+    },
+    {
+     "question": "How many Urban Night Sky Places are there in the world?",
+     "options": [
+      {
+       "key": "a",
+       "text": "3"
+      },
+      {
+       "key": "b",
+       "text": "21"
+      },
+      {
+       "key": "c",
+       "text": "1,000"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "What did Taoyuan do?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Made changes to streetlights"
+      },
+      {
+       "key": "b",
+       "text": "Rested and hunted"
+      },
+      {
+       "key": "c",
+       "text": "Looked for wild animals"
+      }
+     ],
+     "answerKey": "a"
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "titleEn": "Paddling to Reach Beach Trash in Penghu",
    "titleZh": "划皮艇前往澎湖海灘清理垃圾",
