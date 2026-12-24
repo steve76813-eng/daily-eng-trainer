@@ -2,6 +2,525 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-24",
+   "titleEn": "A Train Line in Tainan Moves",
+   "titleZh": "台南一條火車路線搬到地下了",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-24&e_date=2026-12-24&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-24&e_date=2026-12-24&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "Trains run on tracks. Some tracks cross roads. These places are railroad crossings. When a train is coming, a gate comes down. People and vehicles like cars and scooters stop. They wait. Sometimes they have a long wait! The train passes. The gate goes up. Then the people and vehicles can go again.",
+     "zh": "火車在鐵軌上行駛。有些鐵軌會穿越馬路。這些地方就是平交道。當火車快要來時，柵欄門會降下來。行人和汽車、摩托車等車輛會停下來。他們等待著。有時候他們要等很久！火車通過了。柵欄門升起來。然後行人和車輛就可以再前進了。"
+    },
+    {
+     "en": "Railroad crossings look safe. But every year around the world, trains hit people and vehicles.",
+     "zh": "你有沒有看過火車軌道穿越馬路？火車經過時，鐵軌兩側的柵欄會降下來，防止行人或車子闖入。雖然這樣看起來很安全，但每年都還是有人或車子被火車撞到。"
+    },
+    {
+     "en": "So in Tainan, part of a train line moved! It is under the ground now. The new tracks are eight kilometers long. Now 23 railroad crossings on roads are gone. People and vehicles are safer.",
+     "zh": "所以在台南，一部分火車路線搬移了！它現在位於地下。新的鐵軌有八公里長。現在馬路上的二十三處平交道都不見了。行人和車輛更安全了。"
+    },
+    {
+     "en": "This train line went to Tainan Station. This ninety-year-old building is not a station now. There is a new underground station. The old building may have a café and some shops one day. It may have reading and art spaces too.",
+     "zh": "地面上的鐵軌現在已經拆除一部分，火車行駛地下道，使用新的地下車站。古老的舊火車站則會保留下來，預計會有咖啡廳和商店，還有閱讀和藝文空間，聽起來真的不錯！"
+    },
+    {
+     "en": "The railway will take out the tracks on the ground. The new open space will have a walking path and a bike path.",
+     "zh": "鐵軌移除之後，原本的空間會規劃步道跟腳踏車道。這項大改造讓台南更加安全。"
+    },
+    {
+     "en": "The railway is making Tainan safer and better!",
+     "zh": "這條鐵路正讓台南變得更安全、更美好！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Trains run on tracks.",
+     "zh": "火車在鐵軌上行駛。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Some tracks cross roads.",
+     "zh": "有些鐵軌會穿越馬路。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "These places are railroad crossings.",
+     "zh": "這些地方就是平交道。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "When a train is coming, a gate comes down.",
+     "zh": "當火車快要來時，柵欄門會降下來。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "People and vehicles like cars and scooters stop.",
+     "zh": "行人和汽車、摩托車等車輛會停下來。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "They wait.",
+     "zh": "他們等待著。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Sometimes they have a long wait!",
+     "zh": "有時候他們要等很久！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "The train passes.",
+     "zh": "火車通過了。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "The gate goes up.",
+     "zh": "柵欄門升起來。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Then the people and vehicles can go again.",
+     "zh": "然後行人和車輛就可以再前進了。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Railroad crossings look safe.",
+     "zh": "平交道看起來很安全。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "But every year around the world, trains hit people and vehicles.",
+     "zh": "但世界各地每年都有火車撞到行人和車輛。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "So in Tainan, part of a train line moved!",
+     "zh": "所以在台南，一部分火車路線搬移了！",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "It is under the ground now.",
+     "zh": "它現在位於地下。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "The new tracks are eight kilometers long.",
+     "zh": "新的鐵軌有八公里長。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Now 23 railroad crossings on roads are gone.",
+     "zh": "現在馬路上的二十三處平交道都不見了。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "People and vehicles are safer.",
+     "zh": "行人和車輛更安全了。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "This train line went to Tainan Station.",
+     "zh": "這條火車路線以前通往台南車站。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "This ninety-year-old building is not a station now.",
+     "zh": "這棟有九十年歷史的建築現在不再是車站了。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "There is a new underground station.",
+     "zh": "現在有一座新的地下車站。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "The old building may have a café and some shops one day.",
+     "zh": "這棟舊建築有一天可能會有一間咖啡廳和一些商店。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "It may have reading and art spaces too.",
+     "zh": "它也可能會有閱讀和藝文空間。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "The railway will take out the tracks on the ground.",
+     "zh": "鐵路單位將移除地面上的鐵軌。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The new open space will have a walking path and a bike path.",
+     "zh": "新的開放空間將有步道和自行車道。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The railway is making Tainan safer and better!",
+     "zh": "這條鐵路正讓台南變得更安全、更美好！",
+     "para": 5,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "台南市建了新的地下火車站，舊車站做別的用途。",
+   "vocab": [
+    {
+     "term": "railroad crossing",
+     "zh": "平交道。",
+     "examples": [
+      {
+       "en": "I'm late again! I hate this!",
+       "zh": "我又遲到了，真討厭！"
+      },
+      {
+       "en": "What happened?",
+       "zh": "出了什麼事嗎？"
+      },
+      {
+       "en": "I got stuck at the railroad crossing.",
+       "zh": "我卡在平交道。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "scooter",
+     "zh": "摩托車。",
+     "examples": [
+      {
+       "en": "Are you still riding that old scooter?",
+       "zh": "你還在騎那輛舊摩托車？"
+      },
+      {
+       "en": "Yeah, but what difference does that make?",
+       "zh": "對，不過有什麼差別？"
+      },
+      {
+       "en": "Cars have to stop, too!",
+       "zh": "汽車也得停啊。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "pass",
+     "zh": "經過。",
+     "examples": [
+      {
+       "en": "If you’re driving a car, you can take the highway.",
+       "zh": "你假如開車就可以走大馬路。"
+      },
+      {
+       "en": "You don’t have to pass that crossing at all!",
+       "zh": "根本不必經過平交道。"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "通過（考試）"
+    },
+    {
+     "term": "station",
+     "zh": "車站。",
+     "examples": [
+      {
+       "en": "That’s a good reason for getting a car!",
+       "zh": "真是買車的好理由！"
+      },
+      {
+       "en": "Right?",
+       "zh": "對吧？"
+      },
+      {
+       "en": "You can also pick up your friends at the train station in your shiny new car!",
+       "zh": "你也可以開著亮晶晶的新車去火車站接朋友！來跟我讀單字。"
+      },
+      {
+       "en": "railroad crossing",
+       "zh": "平交道 scooter摩托車 pass經過 station車站"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "電視台；電台"
+    },
+    {
+     "term": "track",
+     "level": "B1",
+     "phonetic": "/træk/",
+     "pos": "n.",
+     "zh": "鐵軌",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "小路；追蹤"
+    },
+    {
+     "term": "cross",
+     "level": "A2",
+     "phonetic": "/krɔːs/",
+     "pos": "v.",
+     "zh": "穿越",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "交叉"
+    },
+    {
+     "term": "gate",
+     "level": "B1",
+     "phonetic": "/ɡeɪt/",
+     "pos": "n.",
+     "zh": "柵欄門",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "大門；登機門"
+    },
+    {
+     "term": "vehicle",
+     "level": "B1",
+     "phonetic": "/ˈviːɪkl/",
+     "pos": "n.",
+     "zh": "車輛",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "safe",
+     "level": "A2",
+     "phonetic": "/seɪf/",
+     "pos": "adj.",
+     "zh": "安全的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "保險箱"
+    },
+    {
+     "term": "around",
+     "level": "A2",
+     "phonetic": "/əˈraʊnd/",
+     "pos": "prep./adv.",
+     "zh": "在……各地；周圍",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "大約"
+    },
+    {
+     "term": "hit",
+     "level": "B1",
+     "phonetic": "/hɪt/",
+     "pos": "v.",
+     "zh": "撞擊",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "打；熱門作品"
+    },
+    {
+     "term": "line",
+     "level": "A2",
+     "phonetic": "/laɪn/",
+     "pos": "n.",
+     "zh": "路線",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "線條；隊伍"
+    },
+    {
+     "term": "move",
+     "level": "A2",
+     "phonetic": "/muːv/",
+     "pos": "v.",
+     "zh": "搬移；移動",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "搬家"
+    },
+    {
+     "term": "ground",
+     "level": "A2",
+     "phonetic": "/ɡraʊnd/",
+     "pos": "n.",
+     "zh": "地面",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "場地"
+    },
+    {
+     "term": "kilometer",
+     "level": "B1",
+     "phonetic": "/kɪˈlɑːmɪtər/",
+     "pos": "n.",
+     "zh": "公里",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "building",
+     "level": "A2",
+     "phonetic": "/ˈbɪldɪŋ/",
+     "pos": "n.",
+     "zh": "建築物",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "建造"
+    },
+    {
+     "term": "underground",
+     "level": "B1",
+     "phonetic": "/ˌʌndərˈɡraʊnd/",
+     "pos": "adj.",
+     "zh": "地下的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "地鐵"
+    },
+    {
+     "term": "café",
+     "level": "A2",
+     "phonetic": "/kæˈfeɪ/",
+     "pos": "n.",
+     "zh": "咖啡廳",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "space",
+     "level": "A2",
+     "phonetic": "/speɪs/",
+     "pos": "n.",
+     "zh": "空間",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "太空"
+    },
+    {
+     "term": "railway",
+     "level": "B1",
+     "phonetic": "/ˈreɪlweɪ/",
+     "pos": "n.",
+     "zh": "鐵路",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "take out",
+     "level": "B1",
+     "phonetic": "/teɪk aʊt/",
+     "pos": "phr. v.",
+     "zh": "移除",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "拿出"
+    },
+    {
+     "term": "path",
+     "level": "B1",
+     "phonetic": "/pæθ/",
+     "pos": "n.",
+     "zh": "小徑；步道",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "路線"
+    },
+    {
+     "term": "part",
+     "level": "A2",
+     "phonetic": "/pɑːrt/",
+     "pos": "n.",
+     "zh": "一部分",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "零件；角色"
+    },
+    {
+     "term": "open",
+     "level": "A2",
+     "phonetic": "/ˈoʊpən/",
+     "pos": "adj.",
+     "zh": "開放的；開闊的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "打開"
+    }
+   ],
+   "vocabReview": null,
+   "quiz": [
+    {
+     "question": "Where do vehicles sometimes have a long wait?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Underground tracks"
+      },
+      {
+       "key": "b",
+       "text": "A bike path"
+      },
+      {
+       "key": "c",
+       "text": "A railroad crossing"
+      }
+     ],
+     "answerKey": "c"
+    },
+    {
+     "question": "How long are the new tracks?",
+     "options": [
+      {
+       "key": "a",
+       "text": "5 kilometers"
+      },
+      {
+       "key": "b",
+       "text": "8 kilometers"
+      },
+      {
+       "key": "c",
+       "text": "12 kilometers"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "What will the railway do with the tracks on the ground?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Take them out"
+      },
+      {
+       "key": "b",
+       "text": "Run toy trains"
+      },
+      {
+       "key": "c",
+       "text": "Use them underground"
+      }
+     ],
+     "answerKey": "a"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "titleEn": "Night Sky Over a Taoyuan Mountain",
    "titleZh": "桃園山上的夜空",
