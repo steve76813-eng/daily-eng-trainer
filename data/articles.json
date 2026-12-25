@@ -2,6 +2,654 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-25",
+   "titleEn": "Christmas is Fun in Taiwan",
+   "titleZh": "在台灣過耶誕節真好玩",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-25&e_date=2026-12-25&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-25&e_date=2026-12-25&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "Ho ho ho! Merry Christmas!",
+     "zh": "呵呵呵！耶誕節快樂！"
+    },
+    {
+     "en": "That’s right, Christmas is here! It is everywhere in Taiwan! You can hear Christmas music. You can see Christmas trees and Christmas lights. There are Christmas events at shopping areas, shopping malls, parks, and other places.",
+     "zh": "沒錯，耶誕節到了！台灣到處都是耶誕節的氣氛！你可以聽到耶誕音樂。你可以看到耶誕樹和耶誕燈飾。購物區、購物中心、公園和其他地方都有耶誕活動。"
+    },
+    {
+     "en": "When you think of Christmas, what do you think of? Maybe you think of snow and forests. Maybe you think of hot chocolate and colorful lights. Or maybe you think of Santa and gifts! Well, Taiwan has all of these Christmas things!",
+     "zh": "當你想到耶誕節時，你會想到什麼呢？也許你會想到雪和森林。也許你會想到熱巧克力和五顏六色的燈飾。或者也許你會想到耶誕老公公和禮物！嗯，台灣有所有這些耶誕節的東西！"
+    },
+    {
+     "en": "New Taipei has Taiwan's biggest Christmas event. This year, it is 45 days long! Every year, some areas there turn into Christmasland!",
+     "zh": "新北市有台灣最大的耶誕活動。今年長達45天！每年，那裡的一些區域都會變成耶誕城！"
+    },
+    {
+     "en": "Every year, New Taipei Christmasland has a lot of cool things to see. Some are a surprise! This year, one area has a big pink ship! The ship is not in water. It cannot move. But it is cute! Another area has a hot air balloon. The balloon has lights and music. It does not go up. It cannot fly. But it is cute too! And in another area, you can see Santa and falling snow! The snow is not real. But it is cool!",
+     "zh": "每年，新北歡樂耶誕城都有很多很酷的東西可以看。有些還會讓人驚喜！今年，有一個區域有一艘大大的粉紅色船！這艘船不在水裡。它不能移動。但它很可愛！另一個區域有一個熱氣球。這個氣球有燈光和音樂。它不會升上去。它不能飛。但它也很可愛！在另一個區域，你可以看到耶誕老公公和飄落的雪花！那雪不是真的。但它很酷！"
+    },
+    {
+     "en": "New Taipei Christmasland also has a light show and concerts. Famous singers sang at a big one a few weeks ago.",
+     "zh": "新北歡樂耶誕城還有燈光秀和音樂會。幾週前，有名的歌手在其中一場大型音樂會上唱歌。"
+    },
+    {
+     "en": "And best of all, you can visit New Taipei Christmasland for free! Wow! That is a nice surprise! But…bring some money! You can buy hot chocolate and other drinks, food, and gifts there! In Taiwan, Christmas is a lot of fun! Ho ho ho! Merry Christmas!",
+     "zh": "最棒的是，你可以免費參觀新北歡樂耶誕城！哇！那真是一個美好的驚喜！但是……帶一些錢吧！你可以在那裡買熱巧克力和其他飲料、食物和禮物！在台灣，耶誕節真的很好玩！呵呵呵！耶誕節快樂！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "Ho ho ho!",
+     "zh": "呵呵呵！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Merry Christmas!",
+     "zh": "耶誕節快樂！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "That’s right, Christmas is here!",
+     "zh": "沒錯，耶誕節到了！",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It is everywhere in Taiwan!",
+     "zh": "台灣到處都是耶誕節的氣氛！",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "You can hear Christmas music.",
+     "zh": "你可以聽到耶誕音樂。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "You can see Christmas trees and Christmas lights.",
+     "zh": "你可以看到耶誕樹和耶誕燈飾。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "There are Christmas events at shopping areas, shopping malls, parks, and other places.",
+     "zh": "購物區、購物中心、公園和其他地方都有耶誕活動。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "When you think of Christmas, what do you think of?",
+     "zh": "當你想到耶誕節時，你會想到什麼呢？",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Maybe you think of snow and forests.",
+     "zh": "也許你會想到雪和森林。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Maybe you think of hot chocolate and colorful lights.",
+     "zh": "也許你會想到熱巧克力和五顏六色的燈飾。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Or maybe you think of Santa and gifts!",
+     "zh": "或者也許你會想到耶誕老公公和禮物！",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Well, Taiwan has all of these Christmas things!",
+     "zh": "嗯，台灣有所有這些耶誕節的東西！",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "New Taipei has Taiwan's biggest Christmas event.",
+     "zh": "新北市有台灣最大的耶誕活動。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "This year, it is 45 days long!",
+     "zh": "今年長達45天！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Every year, some areas there turn into Christmasland!",
+     "zh": "每年，那裡的一些區域都會變成耶誕城！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Every year, New Taipei Christmasland has a lot of cool things to see.",
+     "zh": "每年，新北歡樂耶誕城都有很多很酷的東西可以看。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Some are a surprise!",
+     "zh": "有些還會讓人驚喜！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "This year, one area has a big pink ship!",
+     "zh": "今年，有一個區域有一艘大大的粉紅色船！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The ship is not in water.",
+     "zh": "這艘船不在水裡。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "It cannot move.",
+     "zh": "它不能移動。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "But it is cute!",
+     "zh": "但它很可愛！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Another area has a hot air balloon.",
+     "zh": "另一個區域有一個熱氣球。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The balloon has lights and music.",
+     "zh": "這個氣球有燈光和音樂。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "It does not go up.",
+     "zh": "它不會升上去。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "It cannot fly.",
+     "zh": "它不能飛。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "But it is cute too!",
+     "zh": "但它也很可愛！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "And in another area, you can see Santa and falling snow!",
+     "zh": "在另一個區域，你可以看到耶誕老公公和飄落的雪花！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The snow is not real.",
+     "zh": "那雪不是真的。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "But it is cool!",
+     "zh": "但它很酷！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "New Taipei Christmasland also has a light show and concerts.",
+     "zh": "新北歡樂耶誕城還有燈光秀和音樂會。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "Famous singers sang at a big one a few weeks ago.",
+     "zh": "幾週前，有名的歌手在其中一場大型音樂會上唱歌。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "And best of all, you can visit New Taipei Christmasland for free!",
+     "zh": "最棒的是，你可以免費參觀新北歡樂耶誕城！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "Wow!",
+     "zh": "哇！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "That is a nice surprise!",
+     "zh": "那真是一個美好的驚喜！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "But…bring some money!",
+     "zh": "但是……帶一些錢吧！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "You can buy hot chocolate and other drinks, food, and gifts there!",
+     "zh": "你可以在那裡買熱巧克力和其他飲料、食物和禮物！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "In Taiwan, Christmas is a lot of fun!",
+     "zh": "在台灣，耶誕節真的很好玩！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "Ho ho ho!",
+     "zh": "呵呵呵！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "Merry Christmas!",
+     "zh": "耶誕節快樂！",
+     "para": 6,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "新北市歡樂耶誕城有各種聲光娛樂，吸引大批人群。",
+   "vocab": [
+    {
+     "term": "gift",
+     "zh": "禮物。",
+     "examples": [
+      {
+       "en": "What's your favorite part about Christmas?",
+       "zh": "你最喜歡耶誕節哪個部分？"
+      },
+      {
+       "en": "Santa Claus, getting gifts, or a big Christmas dinner?",
+       "zh": "耶誕老公公，收禮物，還是耶誕大餐？"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "天賦"
+    },
+    {
+     "term": "concert",
+     "zh": "音樂會。",
+     "examples": [
+      {
+       "en": "Christmas concerts, for sure!",
+       "zh": "肯定是耶誕音樂會！"
+      },
+      {
+       "en": "Oh, so you like music.",
+       "zh": "所以你喜歡音樂。"
+      },
+      {
+       "en": "I do! I love listening to choirs sing Christmas songs.",
+       "zh": "是！我愛聽合唱團唱耶誕歌曲。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "sing",
+     "zh": "唱歌。",
+     "examples": [
+      {
+       "en": "Do you sing along?",
+       "zh": "你會跟著唱嗎？"
+      },
+      {
+       "en": "Of course!",
+       "zh": "當然！"
+      },
+      {
+       "en": "Remind me not to sit next to you!",
+       "zh": "提醒我不要坐在你旁邊。"
+      },
+      {
+       "en": "Hey, I’m not that bad!",
+       "zh": "我沒有那麼糟糕！"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "colorful",
+     "zh": "各種顏色的。",
+     "examples": [
+      {
+       "en": "How about lights?",
+       "zh": "那燈光秀呢？"
+      },
+      {
+       "en": "I love those too!",
+       "zh": "我也喜歡！"
+      },
+      {
+       "en": "Colorful lights twinkling on Christmas trees always make me happy!",
+       "zh": "耶誕樹上閃亮的彩色燈總是讓我很開心！"
+      },
+      {
+       "en": "Do you like Christmas?",
+       "zh": "來讀單字。"
+      },
+      {
+       "en": "gift",
+       "zh": "禮物 concert音樂會 sing唱歌 colorful各種顏色的"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "多采多姿的"
+    },
+    {
+     "term": "merry",
+     "level": "B2",
+     "phonetic": "/ˈmeri/",
+     "pos": "adj.",
+     "zh": "快樂的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "everywhere",
+     "level": "A2",
+     "phonetic": "/ˈevriwer/",
+     "pos": "adv.",
+     "zh": "到處",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "event",
+     "level": "B1",
+     "phonetic": "/ɪˈvent/",
+     "pos": "n.",
+     "zh": "活動",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "事件"
+    },
+    {
+     "term": "mall",
+     "level": "B1",
+     "phonetic": "/mɔːl/",
+     "pos": "n.",
+     "zh": "購物中心",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "area",
+     "level": "A2",
+     "phonetic": "/ˈeriə/",
+     "pos": "n.",
+     "zh": "區域",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "面積"
+    },
+    {
+     "term": "place",
+     "level": "A2",
+     "phonetic": "/pleɪs/",
+     "pos": "n.",
+     "zh": "地方",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "放置"
+    },
+    {
+     "term": "think of",
+     "level": "B1",
+     "phonetic": "/θɪŋk əv/",
+     "pos": "phr. v.",
+     "zh": "想到",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "想起"
+    },
+    {
+     "term": "forest",
+     "level": "A2",
+     "phonetic": "/ˈfɔːrɪst/",
+     "pos": "n.",
+     "zh": "森林",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "turn into",
+     "level": "B1",
+     "phonetic": "/tɜːrn ˈɪntuː/",
+     "pos": "phr. v.",
+     "zh": "變成",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "cool",
+     "level": "A2",
+     "phonetic": "/kuːl/",
+     "pos": "adj.",
+     "zh": "酷的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "涼爽的"
+    },
+    {
+     "term": "surprise",
+     "level": "A2",
+     "phonetic": "/sərˈpraɪz/",
+     "pos": "n.",
+     "zh": "驚喜",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "使驚訝"
+    },
+    {
+     "term": "ship",
+     "level": "A2",
+     "phonetic": "/ʃɪp/",
+     "pos": "n.",
+     "zh": "船",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "運送"
+    },
+    {
+     "term": "move",
+     "level": "A2",
+     "phonetic": "/muːv/",
+     "pos": "v.",
+     "zh": "移動",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "搬家"
+    },
+    {
+     "term": "cute",
+     "level": "B1",
+     "phonetic": "/kjuːt/",
+     "pos": "adj.",
+     "zh": "可愛的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "hot air balloon",
+     "level": "B1",
+     "phonetic": "/ˌhɑːt ˈer bəluːn/",
+     "pos": "n.",
+     "zh": "熱氣球",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "balloon",
+     "level": "A2",
+     "phonetic": "/bəˈluːn/",
+     "pos": "n.",
+     "zh": "氣球",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "fall",
+     "level": "A2",
+     "phonetic": "/fɔːl/",
+     "pos": "v.",
+     "zh": "落下",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "秋天"
+    },
+    {
+     "term": "real",
+     "level": "A2",
+     "phonetic": "/ˈriːəl/",
+     "pos": "adj.",
+     "zh": "真的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "真實的"
+    },
+    {
+     "term": "light show",
+     "level": "B1",
+     "phonetic": "/laɪt ʃoʊ/",
+     "pos": "n.",
+     "zh": "燈光秀",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "famous",
+     "level": "A2",
+     "phonetic": "/ˈfeɪməs/",
+     "pos": "adj.",
+     "zh": "有名的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "singer",
+     "level": "A2",
+     "phonetic": "/ˈsɪŋər/",
+     "pos": "n.",
+     "zh": "歌手",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "few",
+     "level": "A2",
+     "phonetic": "/fjuː/",
+     "pos": "adj.",
+     "zh": "幾個",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "很少的"
+    },
+    {
+     "term": "visit",
+     "level": "A2",
+     "phonetic": "/ˈvɪzɪt/",
+     "pos": "v.",
+     "zh": "參觀",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "拜訪"
+    },
+    {
+     "term": "free",
+     "level": "A2",
+     "phonetic": "/friː/",
+     "pos": "adj.",
+     "zh": "免費的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "自由的"
+    }
+   ],
+   "vocabReview": null,
+   "quiz": [
+    {
+     "question": "Where is Christmasland?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Taipei"
+      },
+      {
+       "key": "b",
+       "text": "New Taipei"
+      },
+      {
+       "key": "c",
+       "text": "Taichung"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "What can you see at Christmasland?",
+     "options": [
+      {
+       "key": "a",
+       "text": "A plane"
+      },
+      {
+       "key": "b",
+       "text": "A big balloon"
+      },
+      {
+       "key": "c",
+       "text": "A big snowman"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "How much do people pay to visit Christmasland?",
+     "options": [
+      {
+       "key": "a",
+       "text": "A few Taiwan dollars"
+      },
+      {
+       "key": "b",
+       "text": "45 Taiwan dollars"
+      },
+      {
+       "key": "c",
+       "text": "It is free."
+      }
+     ],
+     "answerKey": "c"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "titleEn": "A Train Line in Tainan Moves",
    "titleZh": "台南一條火車路線搬到地下了",
