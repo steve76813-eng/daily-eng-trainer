@@ -2,6 +2,648 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-29",
+   "titleEn": "Fall Supper in a Small Town",
+   "titleZh": "小鎮的秋日餐會",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-29&e_date=2026-12-29&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-29&e_date=2026-12-29&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "A small town in Canada has a big event. It is once a year, in the fall. It is a fall supper! Supper means dinner.",
+     "zh": "加拿大的一個小鎮有一場盛大的活動。這場活動一年一次，在秋天舉行。它就是秋日餐會！supper 的意思是晚餐。"
+    },
+    {
+     "en": "The supper helps to keep the local hall open. People meet there for events. It is a big place. People pay for the supper. The money pays for the hall's heat and other things.",
+     "zh": "加拿大進入秋季就很冷，需要一些溫暖。一個小鎮每年都會在很大的社區活動中心舉辦秋日餐會，參加聚餐交的錢也用來維護活動中心。"
+    },
+    {
+     "en": "In the fall, local farmers pick many vegetables. That makes everyone happy. People bring these vegetables and other food to the hall. They give them for free. There is a lot to cook!",
+     "zh": "秋天時，當地的農夫採收許多蔬菜。這讓每個人都很開心。人們把這些蔬菜和其他食物帶到會堂。他們免費提供這些食材。要煮的東西好多！"
+    },
+    {
+     "en": "Many people make the supper! They work hard for free. Most are in their fifties and sixties. One is 98! They make delicious cabbage rolls. This year they made 1,200! They make other food too.",
+     "zh": "秋天是收穫的季節，當地的農夫免費提供採收的蔬菜交給大廚，那些熱心的志工大廚都已經上了年紀，他們合作準備了豐富的料理，包括1200個高麗菜捲！"
+    },
+    {
+     "en": "People eat the fall supper at the hall. They have a great time. More than 300 came this year!",
+     "zh": "今年的餐會有300多人參加，大家玩得很開心。政府也希望能有更多年輕人幫忙舉辦餐會，讓這個溫暖傳統能延續下去。"
+    },
+    {
+     "en": "The town wants more young people to come and help with the fall supper. Then the supper can keep going for many, many years!",
+     "zh": "這個小鎮希望有更多年輕人來幫忙秋日餐會。這樣餐會就能繼續舉辦很多很多年！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A small town in Canada has a big event.",
+     "zh": "加拿大的一個小鎮有一場盛大的活動。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "It is once a year, in the fall.",
+     "zh": "這場活動一年一次，在秋天舉行。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "It is a fall supper!",
+     "zh": "它就是秋日餐會！",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Supper means dinner.",
+     "zh": "supper 的意思是晚餐。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "The supper helps to keep the local hall open.",
+     "zh": "這場餐會幫助當地的會堂繼續開放使用。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "People meet there for events.",
+     "zh": "人們在那裡聚會參加活動。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "It is a big place.",
+     "zh": "那是一個很大的地方。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "People pay for the supper.",
+     "zh": "人們付錢參加這場餐會。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "The money pays for the hall's heat and other things.",
+     "zh": "這筆錢用來支付會堂的暖氣費用和其他開支。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "In the fall, local farmers pick many vegetables.",
+     "zh": "秋天時，當地的農夫採收許多蔬菜。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "That makes everyone happy.",
+     "zh": "這讓每個人都很開心。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "People bring these vegetables and other food to the hall.",
+     "zh": "人們把這些蔬菜和其他食物帶到會堂。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "They give them for free.",
+     "zh": "他們免費提供這些食材。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "There is a lot to cook!",
+     "zh": "要煮的東西好多！",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Many people make the supper!",
+     "zh": "很多人一起準備這場餐會！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "They work hard for free.",
+     "zh": "他們不收錢，辛勤工作。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Most are in their fifties and sixties.",
+     "zh": "大多數人是五十多歲和六十多歲。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "One is 98!",
+     "zh": "其中一位已經 98 歲了！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "They make delicious cabbage rolls.",
+     "zh": "他們做美味的高麗菜捲。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "This year they made 1,200!",
+     "zh": "今年他們做了 1,200 個！",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "They make other food too.",
+     "zh": "他們也做其他食物。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "People eat the fall supper at the hall.",
+     "zh": "人們在會堂享用秋日餐會。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "They have a great time.",
+     "zh": "他們玩得很開心。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "More than 300 came this year!",
+     "zh": "今年有超過 300 人來參加！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "The town wants more young people to come and help with the fall supper.",
+     "zh": "這個小鎮希望有更多年輕人來幫忙秋日餐會。",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "Then the supper can keep going for many, many years!",
+     "zh": "這樣餐會就能繼續舉辦很多很多年！",
+     "para": 5,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "加拿大小鎮的秋日聚餐，是大家共襄盛舉的活動。",
+   "vocab": [
+    {
+     "term": "hall",
+     "zh": "會堂。",
+     "examples": [
+      {
+       "en": "Where shall we meet next time for dinner?",
+       "zh": "我們下次在哪裡見面吃飯？"
+      },
+      {
+       "en": "How about the food hall at the department store?",
+       "zh": "百貨公司的美食街如何？"
+      },
+      {
+       "en": "Lots of good food there!",
+       "zh": "那裏有很多好吃的！"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "走廊；大廳"
+    },
+    {
+     "term": "pick",
+     "zh": "採摘。",
+     "examples": [
+      {
+       "en": "Again? Why don't we cook something at home?",
+       "zh": "又去嗎？何不在家裡自己煮？"
+      },
+      {
+       "en": "I know a farmer who lets people pick their own vegetables.",
+       "zh": "我認識一個農夫讓人採他種的菜。"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "挑選；撿起"
+    },
+    {
+     "term": "vegetable",
+     "zh": "蔬菜。",
+     "examples": [
+      {
+       "en": "So we go get our vegetables, cook and then eat?",
+       "zh": "所以我們先去採蔬菜，然後煮來吃？"
+      },
+      {
+       "en": "That’s too much work!",
+       "zh": "太多事要做了！"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "pay",
+     "zh": "付錢。",
+     "examples": [
+      {
+       "en": "I’ll do it only if you do the cooking.",
+       "zh": "只有你做菜我才要去。"
+      },
+      {
+       "en": "Okay, and I’ll even pay for the vegetables.",
+       "zh": "好吧，我也出菜錢。"
+      },
+      {
+       "en": "Deal!",
+       "zh": "成交！你喜歡做菜嗎？ 來讀今天的單字。"
+      },
+      {
+       "en": "hall",
+       "zh": "會堂 pick採摘 vegetable蔬菜 pay付錢"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "薪資；付出代價"
+    },
+    {
+     "term": "event",
+     "level": "B1",
+     "phonetic": "/ɪˈvent/",
+     "pos": "n.",
+     "zh": "活動",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "事件"
+    },
+    {
+     "term": "once",
+     "level": "A2",
+     "phonetic": "/wʌns/",
+     "pos": "adv.",
+     "zh": "一次",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "曾經；一旦"
+    },
+    {
+     "term": "fall",
+     "level": "A2",
+     "phonetic": "/fɔːl/",
+     "pos": "n.",
+     "zh": "秋天",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "落下；跌倒"
+    },
+    {
+     "term": "supper",
+     "level": "B2",
+     "phonetic": "/ˈsʌpər/",
+     "pos": "n.",
+     "zh": "晚餐；餐會",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "mean",
+     "level": "A2",
+     "phonetic": "/miːn/",
+     "pos": "v.",
+     "zh": "意思是",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "意味著"
+    },
+    {
+     "term": "keep",
+     "level": "A2",
+     "phonetic": "/kiːp/",
+     "pos": "v.",
+     "zh": "維持；讓……繼續",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "保留"
+    },
+    {
+     "term": "local",
+     "level": "B1",
+     "phonetic": "/ˈloʊkl/",
+     "pos": "adj.",
+     "zh": "當地的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "本地人"
+    },
+    {
+     "term": "open",
+     "level": "A2",
+     "phonetic": "/ˈoʊpən/",
+     "pos": "adj.",
+     "zh": "開放的；營業中的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "打開"
+    },
+    {
+     "term": "place",
+     "level": "A2",
+     "phonetic": "/pleɪs/",
+     "pos": "n.",
+     "zh": "地方",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "放置"
+    },
+    {
+     "term": "heat",
+     "level": "B1",
+     "phonetic": "/hiːt/",
+     "pos": "n.",
+     "zh": "暖氣；熱",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "加熱"
+    },
+    {
+     "term": "farmer",
+     "level": "A2",
+     "phonetic": "/ˈfɑːrmər/",
+     "pos": "n.",
+     "zh": "農夫",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "everyone",
+     "level": "A2",
+     "phonetic": "/ˈevriwʌn/",
+     "pos": "pron.",
+     "zh": "每個人",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "bring",
+     "level": "A2",
+     "phonetic": "/brɪŋ/",
+     "pos": "v.",
+     "zh": "帶來",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "引起"
+    },
+    {
+     "term": "for free",
+     "level": "B1",
+     "phonetic": "/fər friː/",
+     "pos": "phr.",
+     "zh": "免費地",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "free",
+     "level": "A2",
+     "phonetic": "/friː/",
+     "pos": "adj.",
+     "zh": "免費的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "自由的"
+    },
+    {
+     "term": "cook",
+     "level": "A2",
+     "phonetic": "/kʊk/",
+     "pos": "v.",
+     "zh": "煮；烹飪",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "廚師"
+    },
+    {
+     "term": "hard",
+     "level": "A2",
+     "phonetic": "/hɑːrd/",
+     "pos": "adv.",
+     "zh": "努力地",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "困難的；堅硬的"
+    },
+    {
+     "term": "fifties",
+     "level": "B2",
+     "phonetic": "/ˈfɪftiz/",
+     "pos": "n.",
+     "zh": "五十多歲",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "sixties",
+     "level": "B2",
+     "phonetic": "/ˈsɪkstiz/",
+     "pos": "n.",
+     "zh": "六十多歲",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "delicious",
+     "level": "A2",
+     "phonetic": "/dɪˈlɪʃəs/",
+     "pos": "adj.",
+     "zh": "美味的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "cabbage",
+     "level": "B2",
+     "phonetic": "/ˈkæbɪdʒ/",
+     "pos": "n.",
+     "zh": "高麗菜",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "cabbage roll",
+     "level": "B2",
+     "phonetic": "/ˈkæbɪdʒ roʊl/",
+     "pos": "n.",
+     "zh": "高麗菜捲",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "roll",
+     "level": "B1",
+     "phonetic": "/roʊl/",
+     "pos": "n.",
+     "zh": "捲",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "滾動；捲起"
+    },
+    {
+     "term": "great",
+     "level": "A2",
+     "phonetic": "/ɡreɪt/",
+     "pos": "adj.",
+     "zh": "很棒的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "偉大的"
+    },
+    {
+     "term": "keep going",
+     "level": "B1",
+     "phonetic": "/kiːp ˈɡoʊɪŋ/",
+     "pos": "phr. v.",
+     "zh": "繼續下去",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "shall",
+     "level": "B1",
+     "phonetic": "/ʃæl/",
+     "pos": "modal v.",
+     "zh": "將；要不要……",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "department store",
+     "level": "B1",
+     "phonetic": "/dɪˈpɑːrtmənt stɔːr/",
+     "pos": "n.",
+     "zh": "百貨公司",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "lots of",
+     "level": "A2",
+     "phonetic": "/lɑːts əv/",
+     "pos": "phr.",
+     "zh": "很多的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "something",
+     "level": "A2",
+     "phonetic": "/ˈsʌmθɪŋ/",
+     "pos": "pron.",
+     "zh": "某事；某物",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "let",
+     "level": "A2",
+     "phonetic": "/let/",
+     "pos": "v.",
+     "zh": "讓",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "出租"
+    },
+    {
+     "term": "own",
+     "level": "A2",
+     "phonetic": "/oʊn/",
+     "pos": "adj.",
+     "zh": "自己的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "擁有"
+    },
+    {
+     "term": "even",
+     "level": "A2",
+     "phonetic": "/ˈiːvn/",
+     "pos": "adv.",
+     "zh": "甚至；還",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "平的；偶數的"
+    },
+    {
+     "term": "deal",
+     "level": "B2",
+     "phonetic": "/diːl/",
+     "pos": "n.",
+     "zh": "約定；成交",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "交易"
+    }
+   ],
+   "vocabReview": null,
+   "quiz": [
+    {
+     "question": "What does the supper help?",
+     "options": [
+      {
+       "key": "a",
+       "text": "The local hall"
+      },
+      {
+       "key": "b",
+       "text": "The fall"
+      },
+      {
+       "key": "c",
+       "text": "Canada"
+      }
+     ],
+     "answerKey": "a"
+    },
+    {
+     "question": "What do people in their fifties and sixties do for the supper?",
+     "options": [
+      {
+       "key": "a",
+       "text": "Meet for events"
+      },
+      {
+       "key": "b",
+       "text": "Pick vegetables"
+      },
+      {
+       "key": "c",
+       "text": "Make the supper"
+      }
+     ],
+     "answerKey": "c"
+    },
+    {
+     "question": "How many cabbage rolls did people make?",
+     "options": [
+      {
+       "key": "a",
+       "text": "98"
+      },
+      {
+       "key": "b",
+       "text": "300"
+      },
+      {
+       "key": "c",
+       "text": "1,200"
+      }
+     ],
+     "answerKey": "c"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "titleEn": "Girl Makes Phone Grip for Fires",
    "titleZh": "女孩做了一個火災用的手機支架",
