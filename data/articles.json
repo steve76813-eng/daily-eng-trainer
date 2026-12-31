@@ -2,6 +2,614 @@
  "source": "ICRT News for Kids / News Lunchbox",
  "articles": [
   {
+   "date": "2026-12-31",
+   "titleEn": "New Path to Home for Mom",
+   "titleZh": "為媽媽開一條回家的路",
+   "lunchboxUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-31&e_date=2026-12-31&mlevel1=7&mlevel2=96",
+   "sourceUrl": "https://www.icrt.com.tw/news_lunchbox.php?s_date=2026-12-31&e_date=2026-12-31&mlevel1=7&mlevel2=96",
+   "paragraphs": [
+    {
+     "en": "A family lived on a mountain in China. The children grew up. They moved to a city. Later, the father died. The mother was alone on the mountain.",
+     "zh": "有一個家庭住在中國的一座山上。孩子們長大了。他們搬到了城市。後來，父親去世了。母親獨自留在山上。"
+    },
+    {
+     "en": "The children moved their mother to the city. But she did not like it there. She missed her home. She wanted to live there again.",
+     "zh": "山上跟城市大不相同，有一戶人家以前住在山上，孩子們長大後搬到了城市。後來父親去世，他們於是把獨居的媽媽接了過去。但老媽媽一直想念山上的老家，希望能回去住。"
+    },
+    {
+     "en": "An old path goes to her home. But no one uses it. There are snakes on it. It is not safe!",
+     "zh": "有一條舊的小路通往她的家。但沒有人使用那條路了。那條路上有蛇。那不安全！"
+    },
+    {
+     "en": "Long ago, the mother held her daughter's hand on the path. Now her daughter wanted to give back the love. She planned a new path. Her brothers and cousins made it.",
+     "zh": "孩子們小時候媽媽會牽著女兒的手走山路，但現在那條舊山路已經沒有人使用，也有蛇出現。女兒想要報答媽媽，於是規劃了一條新的路線，其他的親人也來幫忙。"
+    },
+    {
+     "en": "The family worked for three months. They finished the new path before winter. It has 430 steps! Sometimes the mountain goes straight up. There is no space for a path. So they put steps on the SIDE of the mountain there! Nothing is under those steps! Whoa!",
+     "zh": "這個家庭工作了三個月。他們在冬天來臨前完成了這條新路。它有 430 個階梯！有時候，山勢筆直向上。那裡沒有空間可以做一條小路。所以他們把階梯裝在山壁的側邊！那些階梯下面什麼都沒有！哇！"
+    },
+    {
+     "en": "Now the 86-year-old mother lives at home, thanks to her children's love!",
+     "zh": "經過三個多月的辛苦工作，他們終於趕在冬天之前修建完成。新的山路共有430階，其中一段沿著峭壁搭建，難度很高。但有了這條路，年邁的母親也能安全回家。"
+    },
+    {
+     "en": "Happy New Year, kids! We will be back on January 4th!",
+     "zh": "新年快樂，小朋友們！我們會在 1 月 4 日回來！"
+    }
+   ],
+   "sentences": [
+    {
+     "en": "A family lived on a mountain in China.",
+     "zh": "有一個家庭住在中國的一座山上。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "The children grew up.",
+     "zh": "孩子們長大了。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "They moved to a city.",
+     "zh": "他們搬到了城市。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "Later, the father died.",
+     "zh": "後來，父親去世了。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "The mother was alone on the mountain.",
+     "zh": "母親獨自留在山上。",
+     "para": 0,
+     "section": "story"
+    },
+    {
+     "en": "The children moved their mother to the city.",
+     "zh": "孩子們把母親接到城市住。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "But she did not like it there.",
+     "zh": "但她不喜歡住在那裡。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "She missed her home.",
+     "zh": "她想念她的家。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "She wanted to live there again.",
+     "zh": "她想再回去住在那裡。",
+     "para": 1,
+     "section": "story"
+    },
+    {
+     "en": "An old path goes to her home.",
+     "zh": "有一條舊的小路通往她的家。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "But no one uses it.",
+     "zh": "但沒有人使用那條路了。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "There are snakes on it.",
+     "zh": "那條路上有蛇。",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "It is not safe!",
+     "zh": "那不安全！",
+     "para": 2,
+     "section": "story"
+    },
+    {
+     "en": "Long ago, the mother held her daughter's hand on the path.",
+     "zh": "很久以前，母親在那條小路上牽著女兒的手。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Now her daughter wanted to give back the love.",
+     "zh": "現在，她的女兒想回報這份愛。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "She planned a new path.",
+     "zh": "她規劃了一條新的小路。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "Her brothers and cousins made it.",
+     "zh": "她的兄弟和表親們把這條路建了出來。",
+     "para": 3,
+     "section": "story"
+    },
+    {
+     "en": "The family worked for three months.",
+     "zh": "這個家庭工作了三個月。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "They finished the new path before winter.",
+     "zh": "他們在冬天來臨前完成了這條新路。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "It has 430 steps!",
+     "zh": "它有 430 個階梯！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Sometimes the mountain goes straight up.",
+     "zh": "有時候，山勢筆直向上。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "There is no space for a path.",
+     "zh": "那裡沒有空間可以做一條小路。",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "So they put steps on the SIDE of the mountain there!",
+     "zh": "所以他們把階梯裝在山壁的側邊！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Nothing is under those steps!",
+     "zh": "那些階梯下面什麼都沒有！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Whoa!",
+     "zh": "哇！",
+     "para": 4,
+     "section": "story"
+    },
+    {
+     "en": "Now the 86-year-old mother lives at home, thanks to her children's love!",
+     "zh": "現在，這位 86 歲的母親住在家裡，多虧了孩子們的愛！",
+     "para": 5,
+     "section": "story"
+    },
+    {
+     "en": "Happy New Year, kids!",
+     "zh": "新年快樂，小朋友們！",
+     "para": 6,
+     "section": "story"
+    },
+    {
+     "en": "We will be back on January 4th!",
+     "zh": "我們會在 1 月 4 日回來！",
+     "para": 6,
+     "section": "story"
+    }
+   ],
+   "vocabIntro": "長大的兒女為了讓母親能夠回老家，自己建了一條山路。",
+   "vocab": [
+    {
+     "term": "path",
+     "zh": "小路。",
+     "examples": [
+      {
+       "en": "Oceans and mountains, which do you like better?",
+       "zh": "海跟山，你比較喜歡哪個？"
+      },
+      {
+       "en": "Mountains. I love walking down mountain paths and looking for birds.",
+       "zh": "山。我喜歡走在山路上尋找鳥兒。"
+      }
+     ],
+     "source": "icrt",
+     "zh2": "路線；途徑"
+    },
+    {
+     "term": "snake",
+     "zh": "蛇。",
+     "examples": [
+      {
+       "en": "Aren’t you afraid of snakes?",
+       "zh": "你不怕蛇嗎？"
+      },
+      {
+       "en": "No, I’ve hardly seen any snakes.",
+       "zh": "不怕，我幾乎沒看過什麼蛇。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "brother",
+     "zh": "兄弟。",
+     "examples": [
+      {
+       "en": "My brother took his daughter hiking on the mountain last Sunday.",
+       "zh": "我弟弟上星期天帶他女兒去爬山。"
+      },
+      {
+       "en": "She saw a snake and her dad screamed!",
+       "zh": "女兒看到一條蛇，她的爸爸尖叫！"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "city",
+     "zh": "城市。",
+     "examples": [
+      {
+       "en": "Will they go hiking again?",
+       "zh": "他們會再去爬山嗎？"
+      },
+      {
+       "en": "Probably not. My brother said it’s safer to stay in the city.",
+       "zh": "大概不會了。我弟弟說待在市區比較安全。"
+      }
+     ],
+     "source": "icrt"
+    },
+    {
+     "term": "mountain",
+     "level": "A2",
+     "phonetic": "/ˈmaʊntn/",
+     "pos": "n.",
+     "zh": "山",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "山區"
+    },
+    {
+     "term": "grow up",
+     "level": "B1",
+     "phonetic": "/ɡroʊ ʌp/",
+     "pos": "phr. v.",
+     "zh": "長大",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "成熟"
+    },
+    {
+     "term": "move",
+     "level": "B1",
+     "phonetic": "/muːv/",
+     "pos": "v.",
+     "zh": "搬遷；搬家",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "移動"
+    },
+    {
+     "term": "later",
+     "level": "A2",
+     "phonetic": "/ˈleɪtər/",
+     "pos": "adv.",
+     "zh": "後來",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "稍後"
+    },
+    {
+     "term": "die",
+     "level": "A2",
+     "phonetic": "/daɪ/",
+     "pos": "v.",
+     "zh": "死亡；去世",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "alone",
+     "level": "A2",
+     "phonetic": "/əˈloʊn/",
+     "pos": "adv.",
+     "zh": "獨自",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "孤單的"
+    },
+    {
+     "term": "miss",
+     "level": "A2",
+     "phonetic": "/mɪs/",
+     "pos": "v.",
+     "zh": "想念",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "錯過"
+    },
+    {
+     "term": "safe",
+     "level": "A2",
+     "phonetic": "/seɪf/",
+     "pos": "adj.",
+     "zh": "安全的",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "保險箱"
+    },
+    {
+     "term": "long ago",
+     "level": "B1",
+     "phonetic": "/lɔːŋ əˈɡoʊ/",
+     "pos": "phr.",
+     "zh": "很久以前",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "hold",
+     "level": "A2",
+     "phonetic": "/hoʊld/",
+     "pos": "v.",
+     "zh": "牽著；握著",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "舉行"
+    },
+    {
+     "term": "give back",
+     "level": "B1",
+     "phonetic": "/ɡɪv bæk/",
+     "pos": "phr. v.",
+     "zh": "回報",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "歸還"
+    },
+    {
+     "term": "plan",
+     "level": "A2",
+     "phonetic": "/plæn/",
+     "pos": "v.",
+     "zh": "規劃",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "計畫"
+    },
+    {
+     "term": "cousin",
+     "level": "A2",
+     "phonetic": "/ˈkʌzn/",
+     "pos": "n.",
+     "zh": "表親；堂親",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "step",
+     "level": "A2",
+     "phonetic": "/step/",
+     "pos": "n.",
+     "zh": "階梯；台階",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "步驟；腳步"
+    },
+    {
+     "term": "straight",
+     "level": "A2",
+     "phonetic": "/streɪt/",
+     "pos": "adv.",
+     "zh": "筆直地",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "直的；坦率的"
+    },
+    {
+     "term": "space",
+     "level": "A2",
+     "phonetic": "/speɪs/",
+     "pos": "n.",
+     "zh": "空間",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "太空"
+    },
+    {
+     "term": "side",
+     "level": "A2",
+     "phonetic": "/saɪd/",
+     "pos": "n.",
+     "zh": "側邊；側面",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "邊；一方"
+    },
+    {
+     "term": "nothing",
+     "level": "A2",
+     "phonetic": "/ˈnʌθɪŋ/",
+     "pos": "pron.",
+     "zh": "沒有任何東西",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "無"
+    },
+    {
+     "term": "thanks to",
+     "level": "B1",
+     "phonetic": "/θæŋks tuː/",
+     "pos": "phr.",
+     "zh": "多虧；由於",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "back",
+     "level": "A2",
+     "phonetic": "/bæk/",
+     "pos": "adv.",
+     "zh": "回來",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "背部"
+    },
+    {
+     "term": "build",
+     "level": "A2",
+     "phonetic": "/bɪld/",
+     "pos": "v.",
+     "zh": "建造",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "建立"
+    },
+    {
+     "term": "ocean",
+     "level": "A2",
+     "phonetic": "/ˈoʊʃn/",
+     "pos": "n.",
+     "zh": "海洋",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "look for",
+     "level": "A2",
+     "phonetic": "/lʊk fɔːr/",
+     "pos": "phr. v.",
+     "zh": "尋找",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "期待"
+    },
+    {
+     "term": "afraid",
+     "level": "A2",
+     "phonetic": "/əˈfreɪd/",
+     "pos": "adj.",
+     "zh": "害怕的",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "hardly",
+     "level": "B1",
+     "phonetic": "/ˈhɑːrdli/",
+     "pos": "adv.",
+     "zh": "幾乎不",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "hiking",
+     "level": "B1",
+     "phonetic": "/ˈhaɪkɪŋ/",
+     "pos": "n.",
+     "zh": "健行",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "scream",
+     "level": "B2",
+     "phonetic": "/skriːm/",
+     "pos": "v.",
+     "zh": "尖叫",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "probably",
+     "level": "A2",
+     "phonetic": "/ˈprɑːbəbli/",
+     "pos": "adv.",
+     "zh": "大概；很可能",
+     "source": "cefr",
+     "examples": []
+    },
+    {
+     "term": "stay",
+     "level": "A2",
+     "phonetic": "/steɪ/",
+     "pos": "v.",
+     "zh": "待著；停留",
+     "source": "cefr",
+     "examples": [],
+     "zh2": "住宿"
+    }
+   ],
+   "vocabReview": "你記住了嗎？ 今天學到的單字 path小路 snake蛇 brother兄弟 city城市",
+   "quiz": [
+    {
+     "question": "What did the family build?",
+     "options": [
+      {
+       "key": "a",
+       "text": "A house"
+      },
+      {
+       "key": "b",
+       "text": "A path"
+      },
+      {
+       "key": "c",
+       "text": "A city"
+      }
+     ],
+     "answerKey": "b"
+    },
+    {
+     "question": "Why is the old path not safe?",
+     "options": [
+      {
+       "key": "a",
+       "text": "It has too many steps."
+      },
+      {
+       "key": "b",
+       "text": "It is too high."
+      },
+      {
+       "key": "c",
+       "text": "It has snakes."
+      }
+     ],
+     "answerKey": "c"
+    },
+    {
+     "question": "How many steps does the new path have?",
+     "options": [
+      {
+       "key": "a",
+       "text": "43"
+      },
+      {
+       "key": "b",
+       "text": "430"
+      },
+      {
+       "key": "c",
+       "text": "4,300"
+      }
+     ],
+     "answerKey": "b"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "titleEn": "Fall Supper in a Small Town",
    "titleZh": "小鎮的秋日餐會",
